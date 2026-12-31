@@ -1,0 +1,879 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#142a20"><title>ONCE 万植 × 半意空间绿植造景方案</title><link rel="icon" href="data:,"><style>:root{--paper:#f5f5ef;--ink:#182d23;--fg:var(--ink);--dark:#132b21;--dim:#566553;--soft:#e9e9df;--rule:rgb(24 45 35/.18);--x:clamp(30px,5vw,135px);--y:clamp(15px,3.7vh,58px);--bar:clamp(44px,5.8vh,64px);--edge:calc(var(--bar) + var(--y) + 1.8vh);--roman:Baskerville,"Times New Roman","Songti SC",STSong,SimSun,serif;--sans:"Helvetica Neue","PingFang SC","Microsoft YaHei",Arial,sans-serif;--base:clamp(15px,min(1.3vw,2.24vh),28px);--sm:clamp(12px,min(1.05vw,1.86vh),21px);--h:clamp(31px,min(3.36vw,6.25vh),84px);--ease:cubic-bezier(.19,1,.22,1)}
+*{box-sizing:border-box}body,html{margin:0;width:100%;height:100%;overflow:hidden;background:var(--paper);color:var(--ink);font:400 var(--base)/1.65 var(--sans);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+html{overscroll-behavior:none}body{background:var(--bg,var(--paper))}button,input,output{font:inherit;color:inherit}button{background:none;border:0;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;padding:0;touch-action:manipulation;-webkit-tap-highlight-color:transparent;transition:background-color .22s,transform .2s var(--ease),opacity .2s;letter-spacing:inherit}
+button:not(:disabled):active{transform:scale(.966)}button:disabled{opacity:.34;cursor:default}button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #be8b3d;outline-offset:3px}a{color:inherit}
+::selection{color:#fff;background:#59764d}h1,h2,h3,p,figure,ol,dl,dd{margin:0}h1,h2,h3{font-family:var(--roman);font-weight:500;line-height:1.28;text-wrap:balance}h2{font-size:var(--h);letter-spacing:.015em}h3{font-size:1.36em}b,strong{font-weight:500}p{line-height:1.96;text-wrap:pretty}small{display:block;font-size:var(--sm);color:var(--dim);line-height:1.7}img,.art{display:block;width:100%;height:100%;object-fit:cover}img[hidden]{display:none}.abs,#app,main,.page,.hero,.scene,.background{position:absolute;inset:0}
+.sr,.skip:not(:focus){position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(100%);white-space:nowrap}.skip:focus{position:fixed;left:20px;top:0;background:#fff;z-index:20;padding:10px}main:focus{outline:none}
+.page{background:var(--paper);overflow:hidden}.p-model{background:var(--soft)}.p-cover,.p-night,.p-day,.p-mood.z-B,.p-sum{background:var(--dark);color:#fff;--dim:#cfdbc9;--rule:#fff3}
+#stage{isolation:isolate}.current{z-index:1}.inner{position:absolute;inset:var(--edge) var(--x);display:grid;align-items:center;gap:5vw;grid-template-columns:55% 1fr}.inner>*{min-height:0;min-width:0}.inner:not(.quotePage){grid-template-rows:100%}
+header,footer{position:absolute;display:flex;align-items:center;justify-content:space-between;left:var(--x);right:var(--x);height:var(--bar);z-index:4;pointer-events:none;color:var(--fg);transition:color .26s}header{top:max(var(--y),env(safe-area-inset-top))}footer{bottom:max(var(--y),env(safe-area-inset-bottom))}header>*,footer>*{pointer-events:auto}
+.identity,.tools,.glass,.actions,.couple,.chooser,.submit,.sumButtons,.sceneBtn{display:flex;align-items:center}.identity{gap:1.3vw}.logo{min-height:44px;flex:none}.logo img{height:auto;width:clamp(114px,10.1vw,245px);filter:brightness(.42) sepia(.35) hue-rotate(85deg)}#chapter{border-left:1px solid var(--rule);padding-left:1.4vw;line-height:1.1;font-size:var(--sm);letter-spacing:.08em}
+.i{width:1.35em;height:1.35em;flex:none}.glass{color:var(--ink);background:rgb(255 255 250/.7);border-radius:99px;box-shadow:inset 0 1px 1px #fff,inset 0 0 0 1px #27473220,0 5px 18px #1726170c;-webkit-backdrop-filter:blur(22px) saturate(148%);backdrop-filter:blur(22px) saturate(148%);padding:3px;justify-content:center;isolation:isolate}
+.glass>i{height:1.15em;width:1px;background:currentColor;opacity:.24}.glass button{min-width:var(--bar);min-height:var(--bar);border-radius:99px;gap:.5em;position:relative}.tools{font-size:var(--sm)}.tools button:first-child{padding:0 1.25em 0 1em}.tools .i{width:1.33em}.tools button:last-child .i,.x .i{width:1.5em;height:1.5em}
+nav.glass{padding:4px}nav.glass button{width:calc(var(--bar)*1.52)}nav .i{width:clamp(24px,3.55vh,44px);height:auto;stroke-width:1.32}
+#count{min-height:44px;gap:1em;font:400 clamp(13px,1.05vw,22px)/1 var(--sans);letter-spacing:.06em;font-variant-numeric:tabular-nums}#count em{font-style:normal;opacity:.76}#count span{width:clamp(72px,8vw,172px);height:1px;background:color-mix(in srgb,currentColor 23%,transparent)}#count i{display:block;height:2px;margin-top:-.5px;background:currentColor;transform-origin:left;transition:transform .38s var(--ease)}
+.onPhoto,.forest,.sum{--fg:#fff;--rule:#fff4;--bg:var(--dark)}.onPhoto .logo img,.forest .identity img,.sum .identity img{filter:brightness(0) invert(1)}
+.onPhoto header .glass,.onPhoto footer .glass,.forest .glass:not(dialog *),.sum header .glass,.sum footer .glass,.idea .tools,.idea footer nav,.bigpic .glass,.divider .glass{color:#fff;background:rgb(34 44 32/.37);box-shadow:inset 0 1px 1px #ffffff82,inset 0 0 0 1px #ffffff42,inset 0 -6px 16px #ffffff0c,0 6px 22px #090f0a19}
+.cover .identity{visibility:hidden}.hero{display:flex;align-items:center;background:#122211}.hero::after{position:absolute;inset:0;content:"";background:linear-gradient(90deg,#0311088a,rgba(0,15,2,.28) 49%,transparent 80%),linear-gradient(0deg,#06100750,transparent 30%);pointer-events:none}.lockup{position:relative;z-index:1;margin-left:8.4vw;padding-bottom:1.5vh}.couple{gap:.68em;font-size:clamp(26px,2.8vw,78px);line-height:1.15}.couple .logo img{width:5.75em}.couple span{font:200 .94em/1 var(--sans);opacity:.85}.couple strong{font-weight:300;letter-spacing:.13em}.lockup h1{font-size:min(6.35vw,12vh);line-height:1.38;letter-spacing:.055em;margin:.2em 0 .47em -.038em;font-weight:500}.lockup p{font:400 min(1.58vw,3.3vh)/1.5 var(--sans);letter-spacing:.4em;display:flex;align-items:center;gap:1.3em}.lockup p:before{content:"";width:3.4em;height:1px;background:#ffffffad}
+@media(prefers-reduced-motion:no-preference){.p-cover:first-child .lockup{animation:appear .85s var(--ease) both}.hero>img{animation:grow 1.55s var(--ease) both}@keyframes appear{from{transform:translateY(14px);opacity:.35}to{transform:translateY(0);opacity:1}}@keyframes grow{from{transform:scale(1.035)}to{transform:scale(1)}}}
+.zoom{display:block;position:relative;overflow:hidden;cursor:zoom-in;width:100%;height:100%;min-height:0;min-width:0;border-radius:0}.zoom:active:not(:disabled){transform:none}.zoom img{transition:transform .68s var(--ease)}
+.idea:not(body){display:grid;grid-template-columns:51fr 49fr;align-items:center;height:100%;overflow:hidden}.prose{padding:var(--edge) 5.6vw var(--edge) var(--x)}.prose h2{margin-bottom:3.5vh;font-size:min(3.8vw,6.5vh)}.prose p{margin-top:1.58vh;line-height:1.86}.offer{margin-top:3.2vh;padding-top:2.3vh;border-top:1px solid var(--rule);display:flex;align-items:center;gap:1.5em;font-size:var(--sm)}.offer span{color:var(--dim)}
+.brief>p,.detailcopy>p{margin-top:1.4em}.brief>small{margin-top:1.45em}.mood.inner{grid-template-columns:36% 1fr;gap:4.4vw}.location{margin-bottom:2.6vh;font-size:1.045em;letter-spacing:.16em}.mood h2{font-size:min(4.4vw,7.6vh);letter-spacing:.02em}.mood p{max-width:23em}.palette{font-size:var(--sm);margin-top:6vh;color:var(--dim)}.palette div{display:flex;width:80%;height:4.4vh;margin-bottom:1.5vh}.palette b{flex:1}.board{display:grid;grid-template-columns:1.42fr 1fr;grid-template-rows:1fr 1fr;gap:.85vw;height:98%}.board>*:first-child{grid-row:1/3}.board img{object-position:50% 40%}
+.surveyL{height:98%;display:grid;grid-template-rows:1fr 12%;gap:1.6vh}.chooser{gap:.65em}.chooser button{width:16%;height:100%;opacity:.6}.chooser [aria-pressed=true]{outline:2px solid #55684c;outline-offset:2px;opacity:1}.chooser span{font-size:var(--sm);margin-left:auto;text-align:right;color:var(--dim)}.link{min-height:44px;gap:.62em;font-size:max(var(--sm),.87em);white-space:nowrap;border-bottom:1px solid currentColor}.link .i{width:1.2em}.brief>.link{margin-top:3vh}
+.plan{grid-template-columns:53% 1fr;gap:4vw}.plan .zoom img{object-fit:contain}.plan h2,.model h2,.pair h2{font-size:min(3.03vw,5.2vh)}.plan ol{list-style:none;padding:0;margin:2.9vh 0}.plan li{display:flex;align-items:flex-start;gap:1em;margin:1.62vh 0;line-height:1.52}.plan li>span{display:grid;place-items:center;width:1.85em;height:1.85em;border-radius:50%;color:white;background:#183c2c;font-size:.86em}.plan small{font-size:.91em;line-height:1.58}.dims{color:var(--dim);font-size:var(--sm);border-top:1px solid var(--rule);padding-top:1.5vh}.actions,.sumButtons,.sceneBtn{gap:1.75em}.actions{margin-top:1.3vh}
+.model.inner{left:2.8vw;grid-template-columns:63% 1fr;gap:3vw}.sandbox{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1vh}#garden{position:relative;flex:1;min-height:0;width:100%;touch-action:none}#garden canvas,#garden .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}.switch{width:max-content;font-size:max(var(--sm),.88em)}.switch button{padding:0 1.5em;min-height:max(42px,2.65em)}.switch [aria-pressed=true],.primary{background:#244632;color:white}.model dl{margin:3.2vh 0}.model dl>div{display:flex;gap:1.2em;padding:1.25vh 0;border-bottom:1px solid var(--rule);font-size:.94em}.model dt{color:var(--dim)}
+.scene::after{position:absolute;content:"";inset:0;background:linear-gradient(#040e0c80,transparent 22%,transparent 59%,#030d08c7);pointer-events:none}.caption,.sceneBtn{position:absolute;z-index:1;left:var(--x);bottom:calc(var(--edge) + .6vh);color:white;text-shadow:0 2px 16px #0a140cc7}.caption h2{font-size:min(3.4vw,6vh);margin-bottom:.2em}.caption p{font-size:1em;line-height:1.8;letter-spacing:.035em}.sceneBtn{left:auto;right:var(--x);bottom:var(--edge);font-size:.93em}.onPhoto:not(.cover) #chapter,.onPhoto:not(.cover) #count{text-shadow:0 1px 5px #0009}
+.details{grid-template-columns:44% 1fr;gap:5.5vw}.detailcopy{height:100%;display:flex;flex-direction:column;justify-content:center}.detailcopy>p{max-width:30em;margin:2vh 0 4.2vh}.macro{display:grid;align-items:end;grid-template-columns:53% 1fr;gap:1.8vw;height:54%;min-height:0;grid-template-rows:100%}.macro p{font-size:.88em;color:var(--dim)}
+.pair{grid-template-columns:61% 1fr;gap:4vw}.compareBox{width:100%;max-width:94vh;justify-self:center}.wiper{position:relative;width:100%;aspect-ratio:4/3;isolation:isolate;touch-action:none;user-select:none}.wiper .before{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--at)) 0 0)}.divider{position:absolute;left:var(--at);top:0;bottom:0;background:white;width:2px;display:flex;align-items:center;justify-content:center;box-shadow:1px 0 10px #0003}.divider b{position:absolute;min-width:52px;height:52px;box-shadow:0 1px 12px #0003,inset 0 0 0 1px #fff;background:#10251c66}.wiper input{position:absolute;inset:0;margin:0;width:100%;height:100%;opacity:0;cursor:ew-resize;touch-action:none}.wiper:focus-within .divider b{outline:3px solid #fff;outline-offset:3px}.compareleg{display:flex;justify-content:space-between;margin-top:1vh;font-size:var(--sm)}.pair .switch{margin-top:4vh}
+.service{grid-template-columns:1fr 41%;gap:8vw}.serviceImage{display:grid;height:100%;grid-template-rows:1fr auto;gap:.9vh}.stages>div{display:grid;grid-template-columns:4.8em 1fr;gap:1vw;align-items:baseline;border-top:1px solid var(--rule);padding-top:2.4vh;margin-top:3.7vh}.stages b{font-weight:500;font-size:1.12em}.stages p{line-height:1.85}
+.quotePage{grid-template-columns:1fr;align-content:center;gap:2vh;font-variant-numeric:tabular-nums}.quoteHead,.qtots,.qtotals,.qtotals>div,.ledger button,.trip,.menuBottom,.editor h3,.formFooter{display:flex;align-items:center;justify-content:space-between}.quoteHead>div{font-size:var(--sm);color:var(--dim)}.quoteHead h2{font-size:min(3.1vw,5vh)}.tablewrap{width:100%;min-width:0;overflow:auto}table{border-collapse:collapse;width:100%;text-align:right;white-space:nowrap;font-size:.96em}th,td{padding:0 .75em;height:5.07vh;border-bottom:1px solid #23342322}th{font-weight:500;background:#e5e9df;color:#314434}td:first-child,th:first-child,td:nth-child(2),th:nth-child(2){text-align:left}td:first-child,td:last-child{font-weight:500}td:nth-child(2){color:var(--dim)}sup{font-size:.65em;color:#607749}.qtotals{justify-content:flex-end;gap:3.6vw;flex-wrap:wrap}.qtotals>div{gap:1em;line-height:1.4}.qtotals b{font-size:1.15em}.qtotals strong{font-size:1.67em}.notes{font-size:var(--sm)}
+.totPage{grid-template-columns:43% 1fr;gap:7vw}.money{font-family:var(--roman);font-size:min(6.1vw,11.6vh);margin:.35em 0 .09em;line-height:1.08;letter-spacing:-.015em;font-variant-numeric:lining-nums}.totalIntro p{font-size:.95em;color:var(--dim)}.sumButtons{margin-top:6vh}.ledger button,.trip{text-align:left;width:100%;border-bottom:1px solid var(--rule);padding:2.5vh 0;gap:1em}.ledger b{font-size:1.12em}.ledger strong{font-size:1.26em;font-variant-numeric:tabular-nums}.ledger small{margin-top:.4em}.inclusion{margin-top:3.8vh}.inclusion p{font-size:.88em;color:var(--dim);margin-top:.63em;line-height:1.8}
+dialog{color:var(--ink);border:0;padding:0;outline:none;background:rgba(248,249,243,.98);max-width:94vw;max-height:91dvh;border-radius:28px;box-shadow:0 25px 110px #00180d42;overscroll-behavior:contain;scrollbar-width:thin}
+dialog::backdrop{background:#07170d66;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}dialog[open]{animation:open .3s var(--ease) both}@keyframes open{from{opacity:.1;transform:translateY(9px) scale(.977)}}dialog .x{position:absolute;top:20px;right:20px;z-index:3;font-size:15px}dialog h2{font-size:clamp(28px,2.7vw,52px)}.menu{width:min(1150px,92vw);padding:5vh 4vw 3vh}.chapters{margin:5vh 0 3vh;display:grid;grid-template-columns:.9fr 1.1fr 1.1fr 1fr;gap:1.6em}.chapters h3{font-size:1.14em;font-weight:600;padding:0 0 .76em;border-bottom:1px solid var(--rule);margin-bottom:.55em}.chapters button{width:100%;justify-content:flex-start;gap:.95em;font-size:.88em;min-height:44px;border-radius:8px;padding:.2em .6em}.chapters small{font:1em/1 var(--roman);opacity:.87}.chapters button[aria-current]{background:#254833;color:white}.chapters button[aria-current] small{color:white}.menuBottom{padding-top:1vh;border-top:1px solid var(--rule)}.bigpic{width:100vw;height:100dvh;max-width:none;max-height:none;border-radius:0;overflow:hidden;background:#0c160fee;color:white}.bigpic .x{position:fixed}.pan{width:100%;height:100%;display:flex;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin}.mat{width:calc(min(99vw,99dvh * var(--ar)) * var(--mag,1));aspect-ratio:var(--ar);flex:none;margin:auto}.mat img,.mat svg{width:100%;height:100%;display:block;object-fit:contain}.zoomTools{position:absolute;bottom:18px;left:50%;transform:translateX(-50%);font-size:14px}.zoomTools button:nth-child(2){min-width:72px}
+.editor{width:min(900px,94vw);padding:32px 3vw 0;font-size:16px;font-variant-numeric:tabular-nums}.editor p{margin:12px 0 24px;font-size:.91em;color:var(--dim)}.charges{display:flex;gap:24px}.charges label{display:flex;flex-direction:column;gap:4px;flex:1}.editor input{background:white;min-width:0;width:100%;font-size:16px;padding:7px 10px;border:1px solid #c2cabb;border-radius:8px}.editor input:invalid{outline:2px solid #aa390b}.editor h3{font-size:22px;margin:30px 0 10px}.editor h3 strong{font:500 18px var(--sans)}.editRow{display:grid;grid-template-columns:minmax(0,1fr) 17% 21% 20%;gap:12px;align-items:center;border-bottom:1px solid var(--rule);padding:8px 0;line-height:1.5}.editRow output,.rowHead span:last-child{text-align:right;overflow-wrap:anywhere}.editRow small,.rowHead{font-size:13px;color:var(--dim)}.formFooter{position:sticky;bottom:0;background:#f5f7f1;border-top:1px solid #d8ded6;padding:14px 0 calc(14px + env(safe-area-inset-bottom))}.formFooter small{font-size:13px}.formFooter strong{font-size:1.42em}.submit{gap:7px}.submit button{min-height:44px;border-radius:25px;font-size:14px;padding:0 18px;border:1px solid #33573c45}.submit button.primary{padding:0 24px}.primary{background:#244632;color:white}#toast{position:fixed;z-index:16;bottom:6%;left:50%;border-radius:40px;background:#14261ff0;color:white;padding:12px 20px;font-size:14px;pointer-events:none;transform:translate(-50%,25px);opacity:0;transition:transform .28s var(--ease),opacity .24s;max-width:90vw;width:max-content}#toast.visible{opacity:1;transform:translate(-50%,0)}
+.glass button:before{content:"";position:absolute;inset:0;border-radius:inherit;opacity:0;background:linear-gradient(145deg,#ffffff72,#ffffff17);box-shadow:inset 0 1px 6px #ffffff59,0 2px 6px #001f0411;transition:opacity .2s,transform .29s var(--ease);transform:scale(.87);pointer-events:none}
+@media(hover:hover) and (pointer:fine){.glass button:enabled:hover:before{opacity:.57;transform:scale(1)}.link:hover,.logo:hover{opacity:.73}.zoom:not(.background):hover img{transform:scale(1.023)}.chapters button:not([aria-current]):hover,.submit button:not(.primary):hover{background:#dfe8da}.ledger button:hover,.chooser button:hover{opacity:.85}.submit button.primary:hover{background:#163323}}
+.glass button:not(:disabled):active:before{opacity:.85;transform:scale(1.06)}.glass button:active:not(:disabled){transform:scale(.91)}.switch button{transition:transform .18s var(--ease),background-color .26s,color .24s}
+@media(min-width:901px) and (max-height:650px){:root{--base:clamp(12px,2.21vh,14px);--sm:clamp(11px,1.91vh,13px);--bar:41px;--y:2vh}.plan li{margin:1vh 0}.model dl,.plan ol{margin:1.3vh 0}.offer{margin-top:1.8vh;padding-top:1.2vh}.actions{margin:0}.quotePage{gap:1.5vh}}
+@media(min-aspect-ratio:2/1){.inner{max-width:190vh;margin-left:auto;margin-right:auto}.caption p{max-width:68vw}.compareBox{max-width:89vh}.prose{padding-right:9vw}.mood.inner{gap:3vw}}
+@media(max-width:1000px) and (min-width:761px) and (min-height:650px){:root{--x:4vw;--base:15px;--sm:12px}.inner{gap:3vw}.prose{padding-right:4vw}.offer{flex-wrap:wrap;gap:.1em}.plan{grid-template-columns:50% 1fr}.model.inner{grid-template-columns:58% 1fr}.pair{grid-template-columns:55% 1fr}.service{gap:4vw}.stages>div{display:block;margin-top:2vh;padding-top:1.5vh}.stages p{margin-top:.6vh}.caption p{max-width:60vw}.board{grid-template-columns:1fr 1fr;height:75%}.board>*:first-child{grid-column:1/3;grid-row:1/2}.model dl>div{display:block}.switch button{padding:0 1em}}
+@media(max-width:760px),(max-aspect-ratio:1/1),(max-height:525px){
+:root{--x:5.6vw;--y:2.4vh;--base:16px;--sm:13px;--bar:43px;--edge:calc(var(--bar) + max(var(--y),env(safe-area-inset-top)) + 20px);--h:clamp(27px,7vw,40px)}
+body{height:100dvh}.page{overflow:auto;overscroll-behavior:contain;padding:var(--edge) var(--x) calc(var(--edge) + env(safe-area-inset-bottom));scroll-padding-block:var(--edge);scrollbar-width:none}.page::-webkit-scrollbar{display:none}.inner,.idea:not(body){position:static;display:flex;flex-direction:column;align-items:stretch;height:auto;gap:3.2vh;min-height:100%;justify-content:center}.inner>*,.idea>*{flex:none}.p-cover,.p-day,.p-night{padding:0;overflow:hidden}.tools{font-size:14px}.tools button:first-child{padding:0;min-width:var(--bar)}.tools button span{display:none}.identity{gap:12px}.logo img{width:clamp(87px,24vw,132px)}#chapter{padding-left:12px;font-size:12px;letter-spacing:0;white-space:nowrap}.idea header .tools,.idea footer nav{background:#f6f8f1ed;color:var(--ink);box-shadow:inset 0 0 0 1px #152c231c}.idea .identity img{filter:brightness(.5)}
+body:not(.onPhoto) header:before,body:not(.onPhoto) footer:before{content:"";position:absolute;inset:-80px calc(-1 * var(--x)) -14px;z-index:-1;background:linear-gradient(var(--bg,var(--paper)) 91%,transparent)}body.model{--bg:var(--soft)}body:not(.onPhoto) footer:before{inset:-16px calc(-1 * var(--x)) -80px;background:linear-gradient(0deg,var(--bg,var(--paper)) 89%,transparent)}
+.lockup{margin-left:7vw}.couple{font-size:5.65vw}.lockup h1{font-size:11.4vw;margin:.32em 0 .6em}.lockup p{font-size:4.2vw}.hero>img{object-position:58% 50%}.hero::after{background:linear-gradient(90deg,#04110790,transparent),linear-gradient(0deg,#04110778,transparent 90%)}.prose{padding:0}.prose h2,.mood h2,.plan h2,.model h2,.pair h2,.quoteHead h2{font-size:var(--h)}.prose h2{margin-bottom:2vh}.prose p,.brief p{font-size:.95em;line-height:1.8;margin-top:1em}.offer{margin:2vh 0 0;flex-wrap:wrap;gap:4px;padding-top:1.5vh}.idea:not(body)>.zoom{height:45vh}.offer span{width:100%}.location{font-size:.93em;margin-bottom:1.3vh}.palette{margin-top:2.2vh}.palette div{height:2.7vh;width:100%;margin-bottom:.7vh}.board{height:39vh;gap:7px}.surveyL{height:auto;display:block}.largeSite{aspect-ratio:4/3;height:auto;max-height:45vh}.chooser{margin-top:12px;gap:8px}.chooser button{height:45px;width:14%}.chooser span{font-size:11px}.brief>.link{margin-top:1.5vh}.plan .zoom{height:38vh}.plan ol{margin:1.6vh 0}.plan li{margin:1.3vh 0;gap:.7em}.plan li small{font-size:13px}.plan li b{font-size:15px}.sandbox{height:44vh}.model dl{margin:1.4vh 0}.model dl>div{font-size:14px;padding:.75vh 0}.model .brief>small{margin-top:1em}.switch button{padding:0 1.2em}
+.caption{bottom:calc(var(--edge) + 57px);right:var(--x)}.caption h2{font-size:var(--h)}.caption p{font-size:14px}.sceneBtn{left:var(--x);right:auto;bottom:calc(var(--edge) + 4px)}.scene::after{background:linear-gradient(#061c1180,transparent 20%,transparent 45%,#041507cf 80%,#061509de)}.scene .background{position:absolute;inset:0 0 12% 0;height:88%}.scene .background .art{width:100%}
+.midphoto{height:41vh}.detailcopy{height:auto;display:block}.detailcopy>p{margin:1.4vh 0 2.2vh;font-size:.93em}.macro{height:24vh;gap:4vw}.pair{gap:4vh}.pair .switch{margin-top:2vh}.compareBox{max-width:100%}.pair .brief>small{margin-top:1em}.divider b{min-width:42px;height:42px}
+.serviceImage{height:46vh}.stages>div{display:block;padding-top:1.6vh;margin-top:2.4vh}.stages p{font-size:.94em}.stages b{display:block;margin-bottom:.45em}.quotePage{gap:2vh}.quoteHead{align-items:flex-start;flex-direction:column;gap:.5em}.tablewrap{overflow:visible}.quotePage table{font-size:14px;white-space:normal}.quotePage tbody{display:block}.quotePage thead{display:none}.quotePage tr{display:grid;align-items:center;grid-template-columns:1fr auto auto auto;gap:.4em;border-top:1px solid var(--rule);padding:1em 0}.quotePage td{padding:0;border:0;height:auto;white-space:nowrap}.quotePage td:first-child{font-size:1.1em;grid-column:1/4}.quotePage td:nth-child(2){grid-row:2;grid-column:1/-1;font-size:13px;white-space:normal}.quotePage td:nth-child(3){grid-row:3;grid-column:1;text-align:left}.quotePage td:nth-child(4){grid-row:3;grid-column:2/-1}.quotePage td:nth-child(4):before{content:"单价 ¥"}.quotePage td:last-child{grid-row:1;grid-column:4;font-size:1.14em}.quotePage td:last-child:before{content:"¥"}.qtotals{display:grid;gap:.6em;border-top:1px solid var(--rule);padding-top:1.2em}.totPage{gap:2vh}.money{font-size:clamp(44px,12.8vw,72px)}.sumButtons{margin-top:1.7vh}.ledger button,.trip{padding:1.55vh 0;font-size:.91em}.ledger small{font-size:12px}.ledger strong{font-size:1.14em}.inclusion{margin-top:2vh}.inclusion p{font-size:.9em}
+dialog{border-radius:21px}.menu{padding:25px 5vw}.chapters{grid-template-columns:1fr 1fr;gap:2vh 4vw;margin:3vh 0 1vh}.chapters h3{font-size:15px}.chapters button{font-size:14px;padding:0;gap:9px}.chapters small{margin-left:5px}.menuBottom{gap:8px}.menuBottom small{font-size:11px}.menuBottom button{font-size:13px}.editor{padding:25px 4vw 0;font-size:14px}.editor p{font-size:13px}.editor .x,.menu .x{top:12px;right:12px}.charges{gap:8px;font-size:13px}.editor h3{font-size:17px}.editor h3 strong{font-size:14px}.editRow{gap:5px;grid-template-columns:minmax(0,1fr) 16% 22% 21%;font-size:13px}.editRow small,.rowHead span{font-size:11px}.editRow input{padding:7px 2px;appearance:textfield;-moz-appearance:textfield}.editor input::-webkit-inner-spin-button{display:none}.formFooter{display:block;padding:8px 0 calc(8px + env(safe-area-inset-bottom))}.formFooter>div:first-child{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}.submit{justify-content:space-between}.submit button{font-size:13px;padding:0 12px}.submit button.primary{padding:0 18px}
+}
+@media(max-height:525px) and (min-aspect-ratio:5/4){:root{--x:4vw;--y:3vh;--bar:38px;--edge:calc(var(--bar) + 5vh)}.lockup h1{font-size:10vh}.couple{font-size:5.5vh}.lockup p{font-size:3.4vh}.scene .background{height:100%;inset:0}.caption{bottom:calc(var(--edge) + 4px);right:25vw}.caption p{font-size:12px}.caption h2{font-size:22px}.sceneBtn{right:var(--x);left:auto;flex-direction:column;gap:1vh;font-size:13px}.inner,.idea:not(body){display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:3vw}.inner:not(.quotePage){grid-template-rows:auto}.quotePage{display:block}.board,.surveyL,.plan .zoom,.sandbox,.midphoto,.serviceImage,.idea:not(body)>.zoom{height:65vh}.macro{height:40vh}.stages>div,.prose p,.brief p{font-size:14px}.palette{font-size:12px}.location{font-size:13px}.model.inner{grid-template-columns:58% 1fr}.pair .switch button{padding:0 12px}.details{align-items:start}.inner>*,.idea:not(body)>*{min-width:0}#chapter{font-size:12px}.chapters{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:360px){#chapter{font-size:11px;padding-left:6px}.identity{gap:6px}.chapters h3{font-size:14px}.editor .submit button{padding:0 9px}}
+@media(prefers-reduced-motion:reduce){*,*::after,*::before{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+@media(prefers-reduced-transparency:reduce){.glass{background:#f8f8ef!important;color:#162d23!important;backdrop-filter:none!important}}
+.glass{position:relative;overflow:hidden}.glass .shine{display:block;position:absolute;pointer-events:none;width:70%;height:90%;background:radial-gradient(ellipse at 52% 5%,#ffffff99,transparent 65%);border-radius:100px;top:3%;box-shadow:inset 0 2px 1px #ffffff92}.glass button{z-index:1}.pageGlass{position:absolute;pointer-events:none;inset:-5% auto -5% 0;width:23vw;background:linear-gradient(90deg,transparent,#f5fff610 37%,#ffffff20 48%,#ffffff0d 72%,transparent);mask-image:linear-gradient(90deg,transparent,#000 46%,transparent);-webkit-backdrop-filter:blur(6px) saturate(1.2);backdrop-filter:blur(6px) saturate(1.2)}.bigpic .x{position:fixed}.zoomTools.glass{position:absolute}.x.glass{position:absolute}.scene .caption{max-width:68vw}.pair .brief>.link{margin-top:1.3vh}.pair .brief>small{margin-top:.9em}.onPhoto header .logo img{filter:brightness(0) invert(1) drop-shadow(0 1px 6px #0009)}
+@media(min-aspect-ratio:1/1) and (max-width:1060px){.scene .caption{max-width:62vw}.sceneBtn{gap:.9em}}
+@media(max-aspect-ratio:1/1) and (min-height:526px){
+.scene{display:flex;flex-direction:column;justify-content:center;gap:3.5dvh;padding:var(--edge) 0;background:#10271d}.p-night .scene{background:#0c1a1c}.scene .background{position:relative;top:auto;left:auto;bottom:auto;height:auto;aspect-ratio:4/3;max-height:47dvh;width:100%;flex-shrink:0}.scene .caption,.sceneBtn{position:static;margin:0 var(--x);max-width:none;text-shadow:none}.scene .caption p{font-size:clamp(14px,3.8vw,18px);margin-top:1.4vh}.scene .caption h2{font-size:clamp(28px,7vw,48px)}.sceneBtn{margin-top:-2.7vh}.scene::after{display:none}.scene .background img,.scene .background .art{object-fit:cover;position:absolute;inset:0}.plan .zoom{height:33vh}.plan{gap:1.9vh}.plan li{margin:.95vh 0}.plan .dims{padding-top:1.1vh}.plan .actions{margin-top:.5vh}.midphoto{height:38vh}.p-idea .prose p{line-height:1.73}
+}
+@media(max-height:525px) and (min-aspect-ratio:5/4){.scene .caption{max-width:65vw}.scene .caption p{font-size:13px}}
+@media(max-width:375px){.submit button,.submit button.primary{padding-inline:10px}.editor h3{font-size:16px}.editor h3 strong{font-size:14px}.formFooter strong{font-size:17px}}
+
+/* Keep all materials and both labour and service charges visible on one slide. */
+.p-quote,.p-sum{--dim:rgb(244 252 245/.86);--rule:rgb(244 252 245/.23);color:#fff}
+.quotePage.inner,.totPage.inner,.editor,.quotePage h2,.totalIntro h2,.editor h2,.editor h3,.totalIntro .money{font-family:var(--sans)}
+.quotePage.inner,.totPage.inner,.editor{font-variant-numeric:tabular-nums}
+.quotePage.inner{gap:1.5vh}
+.quotePage table{line-height:1.4;color:inherit}
+.quotePage th{background:rgb(234 249 238/.11);color:inherit}
+.quotePage th,.quotePage td{border-color:rgb(244 252 245/.19)}
+.quotePage sup{color:inherit;font-weight:500;vertical-align:super;font-size:.62em}
+.quotePage .qtotals{display:grid;grid-template-columns:1fr 1fr 1fr 1fr 1.25fr;align-items:end;gap:1vw}
+.qtotals>div{display:grid;align-content:end;justify-items:start;gap:.06em;font-size:.86em;line-height:1.45;white-space:nowrap;color:var(--dim)}
+.qtotals b,.qtotals strong{font-size:1.34em;color:#fff}
+.qtotals>div:last-child{justify-self:end;justify-items:end}
+.qtotals strong{font-size:1.7em;line-height:1.14}
+.quotePage .notes{line-height:1.55}
+.totPage .money{letter-spacing:-.035em;overflow-wrap:anywhere}
+.totPage .ledger button,.totPage .trip{gap:.5em}
+.totPage .ledger strong{flex:none;font-variant-numeric:tabular-nums}
+.totPage .ledger small{font-size:.81em}
+.editor .charges label{min-width:0}
+.editor .priceHint,.editor .calcLine{font-size:13px;line-height:1.65;margin-top:10px}
+.editor .calcLine{text-align:right}
+.editor input{scroll-margin:16px 0 112px}
+.editor .submit button{white-space:nowrap}
+.editor .formFooter{z-index:2}
+@media (min-width:761px) and (aspect-ratio>1/1) and (min-height:526px){
+ .quotePage th,.quotePage td{height:3.98vh}
+ .p-quote.z-B .quotePage th,.p-quote.z-B .quotePage td{height:4.6vh}
+ .quotePage tr.auxStart{border-top:1.5px solid rgb(244 252 245/.49)}
+ .quotePage .tablewrap{align-self:stretch}
+ .totPage.inner{grid-template-columns:42% 1fr;gap:5.5vw}
+ .totPage .money{font-size:min(6vw,11.4vh)}
+ .totPage .inclusion p{line-height:1.7}
+}
+@media (min-width:761px) and (aspect-ratio>1/1) and (max-height:685px) and (min-height:526px){
+ .quotePage.inner{gap:1.1vh}
+ .quotePage th,.quotePage td{height:3.8vh}
+ .quotePage table{font-size:min(2.25vh,1.55vw)}
+ .quotePage .notes{font-size:11px}
+ .quotePage .qtotals>div{font-size:12px}
+ .totPage .ledger button,.totPage .trip{padding:1.65vh 0}
+ .totPage .inclusion{margin-top:2vh}
+ .totPage .inclusion p{font-size:13px}
+}
+@media (max-width:760px),(max-aspect-ratio:1/1),(max-height:525px){
+ .quotePage.inner{gap:2vh}
+ .quotePage .qtotals{display:grid;grid-template-columns:1fr;gap:.5em}
+ .qtotals>div,.qtotals>div:last-child{display:flex;justify-content:space-between;justify-self:stretch;font-size:.95em}
+ .qtotals b{font-size:1.08em}
+ .qtotals strong{font-size:1.45em}
+ .quotePage .tablewrap{overflow:visible}
+ .quotePage .notes{margin-top:.55em}
+ .totPage .ledger small{line-height:1.7;font-size:12px;text-wrap:balance}
+ .totPage .inclusion{margin-bottom:1em}
+ .editor .charges{gap:10px;font-size:13px}
+ .editor .charges label{justify-content:space-between;line-height:1.5}
+ .editor .charges input{padding-inline:4px}
+ .editor .priceHint,.editor .calcLine{font-size:12px}
+ .editor .editorRow{min-width:0}
+ .editor h2{font-size:clamp(22px,6vw,28px)}
+}
+@media (max-width:420px){
+ .editor .charges{display:grid;grid-template-columns:1fr 1fr}
+ .editor .charges label:last-child{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:center}
+ .editor .formFooter small{font-size:12px}
+ .editor .submit button{padding-inline:10px}
+ .editRow input{text-align:right}
+}
+
+:root{
+ --paper:#0b1f18;--dark:#091d16;--ink:#f7f8f3;--fg:#fff;--dim:#c4d3c9;--soft:#0c211a;--rule:rgb(229 248 231 / .22);
+ --sans:-apple-system,BlinkMacSystemFont,"SF Pro Display","Helvetica Neue","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;--roman:var(--sans);
+ --leaf:url("./once-banyi-1b260ff3/images/cover.webp");--shade:linear-gradient(108deg,rgba(6,26,18,.93),rgba(8,31,23,.75) 55%,rgba(8,27,20,.80));
+}
+body{color-scheme:dark;background:#0c211a}
+.page,.page.p-mood,.page.p-sum{background-color:var(--paper);background-image:var(--shade),var(--leaf);background-position:50% 50%;background-repeat:no-repeat;background-size:cover;color:var(--ink)}
+.page.p-plan,.page.p-model{--shade:linear-gradient(90deg,#0c211a 0%,#0c211af7 51%,#0c211ad1)}
+.page.p-quote,.page.p-sum{--shade:linear-gradient(99deg,#071d15ed,#071f18e8 59%,#0b211abf)}
+h1,h2,h3{font-weight:600;letter-spacing:-.025em;line-height:1.21}
+h1,h2,h3,b,.money{font-synthesis:none}h2{color:#fbfcf8}p{text-wrap:pretty;line-height:1.84;color:#e1eae1}b{font-weight:550}small,figcaption{color:var(--dim);font-size:var(--sm);line-height:1.65}
+button,a{-webkit-tap-highlight-color:transparent}.link{border-color:rgba(228,242,221,.56)}a.link{display:inline-flex;align-items:center;text-decoration:none}a:focus-visible,button:focus-visible,input:focus-visible{outline-color:#e6d8ad}
+header .logo img,.logo img,.idea .identity img{filter:brightness(0) invert(1)}.glass,.idea header .tools,.idea footer nav,.onPhoto header .glass,.onPhoto footer .glass,.sum header .glass,.sum footer .glass,.forest .glass:not(dialog *){color:#fff;background:linear-gradient(146deg,#ffffff17,transparent 83%),rgba(20,37,29,.37);box-shadow:inset 0 1px 1px #ffffff69,inset 0 0 0 1px #ffffff38,inset 0 -6px 18px #ffffff09,0 6px 23px #090f0a1e}
+.glass button:before{background:linear-gradient(130deg,#ffffff44,#ffffff08)}
+.glass button:focus-visible{outline-offset:-4px}
+.switch [aria-pressed=true]{background:#dceadf2c;color:#fff;box-shadow:inset 0 1px 4px 0 #ffffff33}
+#chapter{letter-spacing:.04em}body:not(.onPhoto) #chapter{color:#dce6de}
+#count{font-weight:440}#count span{height:2px;border-radius:4px}
+#count i{margin:0}
+.p-cover,.p-care,.p-day,.p-story{padding:0;overflow:hidden}
+.hero{overflow:hidden;background:#0d2116}
+.hero::after{background:linear-gradient(90deg,#00120773,rgba(3,16,7,.18) 52%,transparent 78%),linear-gradient(0deg,#03110865,transparent 28%)}
+.hero .sun{pointer-events:none;mix-blend-mode:screen;transform-origin:92% 1%;background:radial-gradient(ellipse at 91% 3%,#fff1bf83,transparent 28%),linear-gradient(140deg,transparent 45%,#ffeaa525 53%,transparent 54%,#ffe9a445 58%,transparent 59%,#ffe8b328 62%,transparent 67%);mask-image:linear-gradient(#fff,transparent 94%)}
+.canopy{background:repeating-linear-gradient(138deg,transparent 11%,#021608d4 16%,transparent 20%,#010e039c 27%,transparent 29%,#091305c9 39%,transparent 45%);mix-blend-mode:multiply;mask-image:radial-gradient(ellipse at 74% 79%,#000 4%,transparent 65%);pointer-events:none}
+.hero .lockup{margin-left:var(--x);padding-left:1vw;padding-bottom:2vh;text-shadow:0 3px 22px #0003}.couple{font-size:min(2.32vw,4.1vh);gap:.62em}.couple .logo img{width:5.4em}.couple strong{font-weight:480;letter-spacing:.05em}.lockup h1{font-size:min(5.95vw,10.5vh);font-weight:610;letter-spacing:-.025em;line-height:1.18;margin:.29em 0 .47em -.03em}.lockup p{color:#f0f5eaf2;font-size:min(1.62vw,3.1vh);letter-spacing:.3em;gap:.92em}.lockup p::before{width:2.4em}
+@media(prefers-reduced-motion:no-preference){
+.hero>img{animation:forest 28s ease-in-out infinite alternate}.hero .sun{animation:beam 10s ease-in-out infinite alternate}.canopy{animation:canopy 12s ease-in-out infinite alternate}
+@keyframes forest{from{transform:scale(1)}to{transform:scale(1.045) translate(-.4%,.3%)}}
+@keyframes beam{0%{opacity:.19;transform:rotate(1deg)}33%{opacity:.68}65%{opacity:.38}100%{opacity:.83;transform:rotate(6deg)}}
+@keyframes canopy{0%{opacity:.1;transform:translateX(3%)}50%{opacity:.27}100%{opacity:.14;transform:translateX(-4%)}}
+}
+.p-agenda{--shade:linear-gradient(90deg,#04170db0,#071f1759 28%,#001b10c9 55%,#041911c9)}.index.inner{grid-template-columns:34% 1fr;gap:10vw}
+.index h2{font-size:min(7.2vw,12vh);letter-spacing:-.04em}
+.contents button{width:100%;justify-content:flex-start;gap:2.1em;border-top:1px solid #e0f2df4a;min-height:11vh;text-align:left;transition:padding .35s var(--ease),color .24s}.contents button:last-child{border-bottom:1px solid #e0f2df4a}.contents button>span{font-size:min(2.05vw,3.8vh);font-weight:500;letter-spacing:.015em}.contents small{font-weight:400;letter-spacing:.06em;font-variant-numeric:tabular-nums}.contents .i{margin-left:auto;opacity:.76;transition:transform .4s var(--ease)}
+@media(hover:hover){.contents button:hover{padding-left:.55em;color:#e6efce}.contents button:hover .i{transform:translateX(-.5em)}}
+.idea:not(body){grid-template-columns:53fr 47fr}.prose h2{white-space:nowrap;font-size:min(4.63vw,7.7vh);margin-bottom:4vh}.prose p{line-height:1.92;margin-top:2.2vh}.offer{gap:1em;margin-top:4vh}.offer b{white-space:nowrap}
+.mood.inner{grid-template-columns:46fr 54fr;gap:6vw}.mood h2{font-size:min(5.15vw,8.5vh);line-height:1.28;letter-spacing:-.025em}.location{color:#e1ecd9;letter-spacing:.08em;margin-bottom:1.55vh;font-size:.93em}.mood p{max-width:26em;margin-top:2vh}.mood .palette{margin-top:4vh}.palette div{height:2.4vh;margin-bottom:1.1vh;width:86%}.moodpic{height:100%}
+.survey.inner{grid-template-columns:58fr 37fr}.survey figure{display:flex;flex-direction:column;gap:1.35vh;justify-content:center;height:100%}.survey .largeSite{aspect-ratio:4/3;height:auto;max-height:calc(100% - 2.5em)}.survey .largeSite img,.plan .zoom img{object-fit:contain}.survey figcaption{text-align:center;font-size:.82em}
+.plan.inner{grid-template-columns:54fr 40fr}.plan li>span{background:#e6e8ce;color:#16261a;font-weight:650;flex:none}.plan li{margin:1.2vh 0;line-height:1.34}.plan ol{margin:2.1vh 0}.plan li small{font-size:.86em}.plan .dims{line-height:1.55;font-size:.78em}
+.plan h2,.model h2{letter-spacing:-.02em}.model .brief>p{margin-top:2.5vh}.model dl dt{flex-shrink:0}.model dl>div{line-height:1.6;font-size:.88em}.model .switch{margin-top:.6vh}.model dd{color:#f6f8ed}
+.scene::after{background:linear-gradient(#030d09ab,transparent 21%,transparent 56%,#06120bf2)}.scene .caption h2{letter-spacing:-.02em}.scene .caption p{font-size:.95em;color:#fcfcfa;letter-spacing:0}.scene .background img,.stills img{object-position:50% 58%}
+.details.inner{grid-template-columns:52fr 43fr;gap:4.1vw}.details .midphoto{max-height:100%;height:auto;aspect-ratio:1.06}.detailcopy>p{margin:2.45vh 0 3.7vh}.details .macro{grid-template-columns:52fr 44fr;height:53%;align-items:end;gap:1.6vw}.macro p{font-size:.91em}
+.feature.inner{grid-template-columns:47fr 44fr;gap:7vw}.feature .fine{border-top:1px solid var(--rule);color:var(--dim);font-size:var(--sm);line-height:1.75;padding-top:2.5vh;margin-top:3vh}
+.nightset.inner{grid-template-columns:32fr 63fr;gap:4.2vw}.nightset h2{line-height:1.29;font-size:min(4.1vw,7vh)}.nightset p{margin:2vh 0 0}.nightpics{display:grid;grid-template-columns:38fr 62fr;gap:1vw;height:91%;align-items:center;grid-template-rows:100%}.nightpics .zoom:first-child{height:78%}.nightpics .zoom:last-child img{object-position:51% 50%}
+.film{isolation:isolate;background:#0c211a}
+.stills{pointer-events:none}.stills>img{opacity:0}.stills>img:first-child{opacity:1}
+.stills::after{position:absolute;inset:0;content:"";background:linear-gradient(#030b08a8,transparent 21%,transparent 60%,#010b08c9 97%),linear-gradient(33deg,#04120b61,transparent 44%)}
+.filmcopy{position:absolute;bottom:calc(var(--edge) + 2.1vh);left:var(--x);max-width:72vw;text-shadow:0 2px 16px #040c07a8}
+.filmcopy h2{font-weight:580;font-size:min(3.35vw,6vh)}.filmcopy p{color:#fff;margin-top:.46em;letter-spacing:.01em}
+.filmDock.glass{position:absolute;bottom:calc(var(--y) - .65vh);left:50%;transform:translateX(-50%);width:min(50vw,740px);gap:1em;background:rgb(16 29 22/.57);padding:6px .6em;justify-content:space-between}
+.filmDock .i{width:1.3em;height:1.3em}
+.scrub{flex:1;position:relative;padding:0 1.3em;align-self:stretch;display:flex;align-items:center}.states{display:flex;justify-content:space-between;width:100%;position:relative;bottom:.43em}
+.glass .states button{min-width:0;min-height:1.9em;margin:0 -1.48em;line-height:1.1;padding:.25em .46em .2em;opacity:.7;font-size:var(--sm)}
+.glass .states [aria-pressed=true]{opacity:1;font-weight:600}
+.scrub input{position:absolute;z-index:2;bottom:-3px;left:calc(1.3em - 6px);width:calc(100% - 2.6em + 12px);height:22px;margin:0;cursor:ew-resize;appearance:none;-webkit-appearance:none;touch-action:none;background:linear-gradient(90deg,#fff var(--fill),#ffffff50 var(--fill)) center/100% 2px no-repeat}
+.scrub input::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:12px;height:12px;border-radius:50%;box-shadow:0 1px 5px #0003;background:#fff}
+.scrub input::-moz-range-thumb{width:12px;height:12px;border-radius:50%;border:0;background:white}
+.scrub input:focus-visible{outline-offset:0}
+.careMain{isolation:isolate;display:flex;align-items:center;padding:0 var(--x)}.careMain img{z-index:-2}.careMain::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#05170f8f,transparent 77%),linear-gradient(0deg,#06161090,transparent 25%,transparent 81%,#04150c63)}.careMain h2{font-size:min(6.8vw,12vh)}.careMain p{font-size:1.12em;line-height:1.73;margin-top:2.7vh}
+.service.inner{gap:6.2vw}.serviceImage{grid-template-rows:100%}.stages b{color:#fafcf4}.stages>div{margin-top:2.9vh;padding-top:2vh}.stages p{font-size:.94em;line-height:1.76}.totPage .money{font-weight:560}.quotePage .qtotals strong{font-weight:600}
+body.end .identity{visibility:hidden}.p-end{--shade:linear-gradient(100deg,#031910ad,#03221387 30%,#051910d9 62%,#04150cde)}
+.ending.inner{grid-template-columns:45fr 47fr;gap:7vw}.signoff .logo img{width:min(32.2vw,59vh)}.signoff h2{font-size:min(2.28vw,4.1vh);font-weight:425;margin-top:2.8vh;letter-spacing:.15em}.store{display:flex;align-items:center;gap:2vw;justify-content:space-between}.store h3{font-size:min(2.33vw,4.6vh)}.store p{margin:2.2vh 0 2.5vh}.store figure{flex-shrink:0;text-align:center}.store figure .zoom{width:clamp(135px,13vw,270px);height:auto;aspect-ratio:1;background:#fff;border-radius:8px}.store .zoom img{transform:none!important;position:absolute;inset:0}.store figcaption{margin-top:1vh;letter-spacing:.1em;font-size:.78em}
+.route{border-top:1px solid var(--rule);margin-top:4.5vh;padding-top:3.4vh}.route a{font-size:.85em;line-height:1.3;display:inline-flex;align-items:center;gap:.5em;text-decoration:none;color:#d2e3d5}.route .i{width:1em;height:1em}.rail{display:flex;align-items:flex-start;justify-content:space-between;margin-top:2.6vh;position:relative}.rail>div{display:flex;flex-direction:column;align-items:center;gap:.18em;font-size:.95em}.rail>div:first-child{align-items:flex-start}.rail>div:last-child{align-items:flex-end}.rail i{position:relative;display:block;width:13px;height:13px;border-radius:50%;background:#e7ecd8;margin-bottom:1.4vh;border:3px solid #233e28;outline:1px solid #d8dec4}.rail i:after{content:"";position:absolute;inset:-3px;border-radius:inherit}.rail::before{content:"";position:absolute;top:6px;left:6px;right:6px;height:1px;background:#f6ffea88}.rail>div:last-child i{background:#ffc67e;outline-color:#ffc67e}.rail small{font-size:.86em}.qrbig .mat{background:white;width:calc(min(80vw,73dvh) * var(--mag,1))}.qrbig img{position:relative}
+dialog.menu,dialog.editor{background:rgb(13 34 26/.98);border:1px solid #ffffff29;color:#f8f9f3}
+.menu{width:min(1270px,94vw)}.chapters{grid-template-columns:repeat(5,1fr);gap:1.6vw}.chapters button[aria-current]{background:#eaf5e423}.chapters h3{font-size:1.03em;letter-spacing:0}.chapters button{padding-inline:.3em;gap:.6em;font-size:.86em}.chapters button:not([aria-current]):hover,.submit button:not(.primary):hover{background:#fff1}.editor input{color:#fff;border-color:#ffffff30;background:#ffffff0e}.editor input:invalid{outline-color:#ffa987}.editor .formFooter{background:#10261d;border-color:#ffffff4a}.editor .submit button{border-color:#fff4}.editor button.primary,.editor button.primary:hover{background:#d5e2cc;color:#081d14}.editor .charges label{font-size:.94em}.editor h3{line-height:1.4}
+@media (max-aspect-ratio:5/4) and (min-aspect-ratio:1/1) and (min-width:761px){.plan.inner{gap:2.1vw;grid-template-columns:51fr 49fr}.plan .brief{padding-left:1vw}.stages p{font-size:.9em}.model.inner{grid-template-columns:56% 1fr}.model .brief>p{font-size:.95em}.nightpics .zoom:last-child{height:64%}.nightpics .zoom:first-child{height:57%}.store p{font-size:.84em}.chapters{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:761px) and (min-height:526px) and (min-aspect-ratio:1/1){
+.page:not(.p-cover,.p-idea,.p-care,.p-day,.p-story){overflow-y:auto;scrollbar-width:thin}
+.moodpic,.feature>.zoom,.serviceImage{width:min(100%,74vh);justify-self:center}.moodpic{height:min(100%,66vw)}
+.plan .zoom,.model #garden{background:#0c211a}.plan .zoom{height:100%}.details .midphoto{aspect-ratio:auto;height:97%}.survey figure{max-width:97vh}.nightpics{max-height:56vw}.nightpics .zoom:last-child{height:min(100%,45vw)}.prose{padding-right:5vw}
+}
+@media(min-aspect-ratio:2/1) and (min-height:526px){.inner{max-width:169vh}.plan.inner{gap:4vh}.plan li{margin:.8vh 0}.plan ol{margin:1.7vh 0}.model.inner{gap:4vh}.service.inner{gap:8vh}.details .macro{height:48%}.couple .logo{min-height:0}.prose p{max-width:36em}.nightset.inner{gap:6vh}.ending.inner{gap:11vh}.store{gap:3vh}.store figure .zoom{width:26vh}}
+@media(max-width:760px),(max-aspect-ratio:1/1),(max-height:525px){
+:root{--paper:#0b1f18;--bg:#0b1f18}.page{background-size:auto,auto 100dvh;background-position:center,center top;background-repeat:no-repeat;background-attachment:scroll,fixed}.p-cover,.p-day,.p-story,.p-care{padding:0}.hero .lockup{padding:0;margin:0 var(--x);align-self:flex-start;top:21%}.couple{font-size:5.3vw;gap:.56em}.lockup h1{font-size:11.5vw;letter-spacing:-.04em}.lockup p{font-size:4vw}.hero>img{object-position:63% center}.hero::after{background:linear-gradient(155deg,#011a107d,#02150e38 45%,transparent 68%),linear-gradient(0deg,#06160b85,transparent 24%)}
+.p-agenda{--shade:linear-gradient(100deg,#061d13bc,#061b13a8)}.index.inner{gap:5vh}.index h2{font-size:clamp(42px,11vw,72px)}.contents button{min-height:9.5vh;gap:1.2em}.contents button>span{font-size:clamp(19px,5vw,32px)}
+.prose h2{font-size:clamp(26px,8.65vw,52px);margin-bottom:2.2vh}.prose p{margin-top:1.6vh}.offer{margin-top:2.3vh;gap:.35em}.idea:not(body)>.zoom{height:35vh}.mood h2,.nightset h2{font-size:clamp(30px,8.1vw,52px)}.mood .palette{margin-top:2.2vh}.mood .palette div{height:1.8vh}.moodpic{height:42dvh}.mood.inner,.nightset.inner,.feature.inner,.service.inner,.details.inner{gap:3.4vh}.survey.inner{gap:3vh}.survey figure{height:auto}.survey figcaption{text-align:left;font-size:.78em}.survey .largeSite{width:100%;height:auto;aspect-ratio:4/3}
+.plan h2,.model h2{font-size:var(--h)}.plan .dims{font-size:12px}.plan li{margin:1.2vh 0}.plan li small{font-size:13px}.plan .link{font-size:14px}.plan.inner{gap:1.8vh}.model .brief>p{margin-top:1.4vh}
+.details .midphoto{height:36dvh;width:100%;aspect-ratio:auto}.detailcopy>p{margin:1.6vh 0 2.4vh}.details .macro{height:27vh;gap:4vw}.details .macro p{font-size:.87em}.feature>.zoom{height:44vh}.feature .fine{margin-top:2vh;padding-top:1.6vh}.nightpics{height:36dvh;gap:2vw}.nightpics .zoom:last-child{max-height:76vw}.nightpics .zoom:first-child{height:85%}.serviceImage{height:39vh}.service .brief{height:auto}
+.stages p{font-size:.96em}.stages>div{margin-top:2vh;padding-top:1.8vh}.careMain h2{font-size:10.9vw}.careMain p{font-size:1em}.careMain img{object-position:63% center}.careMain{align-items:flex-end;padding-bottom:20vh}.careMain::after{background:linear-gradient(#04190c4f,transparent 28%,#05150cd9 81%)}
+.filmDock.glass{bottom:calc(var(--edge) + .8vh);width:90%;max-width:600px;padding-inline:.3em;gap:.45em}
+.filmcopy{max-width:none;right:var(--x);bottom:calc(var(--edge) + 78px)}.filmcopy h2{font-size:var(--h)}.filmcopy p{font-size:.9em}.scrub input{bottom:-4px}.states{bottom:.41em}
+.ending.inner{gap:6vh}.signoff .logo img{width:min(67vw,360px)}.signoff h2{font-size:clamp(20px,5.1vw,32px);margin-top:1.6vh}.store h3{font-size:1.4em}.store p{font-size:.9em;line-height:1.7;margin:1vh 0}.store figure .zoom{width:clamp(108px,32vw,180px)}.store figcaption{font-size:12px}.store .link{font-size:.81em}.route{margin-top:3vh;padding-top:2.2vh}.rail>div{font-size:14px}.rail small{font-size:12px}
+.chapters{grid-template-columns:1fr 1fr;gap:2.2vh 3vw}.chapters h3{font-size:15px}.chapters button{font-size:14px;gap:.5em}
+}
+@media(max-aspect-ratio:1/1) and (min-height:526px){
+.film{display:flex;flex-direction:column;justify-content:center;gap:3.8vh;padding:var(--edge) 0;background:linear-gradient(#081b14d9,#041710e8),var(--leaf) center/cover}.film .stills,.filmcopy,.filmDock.glass{position:relative;inset:auto;flex-shrink:0}.film .stills{aspect-ratio:4/3;max-height:46dvh}.stills img{object-fit:contain}.stills::after{display:none}.filmDock.glass{transform:none;margin:0 auto}.filmcopy{padding:0 var(--x)}.filmcopy p{min-height:3.5em;font-size:15px}
+}
+@media(max-height:525px) and (min-aspect-ratio:5/4){
+.hero .lockup{align-self:center;top:auto}.couple{font-size:5vh}.lockup h1{font-size:11vh}.lockup p{font-size:3.7vh}.index h2{font-size:12vh}.contents button{min-height:13vh}.contents button>span{font-size:5vh}.prose h2{font-size:4vw}.idea:not(body)>.zoom,.moodpic,.serviceImage,.details .midphoto,.feature>.zoom,.nightpics{height:67vh}.service.inner,.details.inner,.feature.inner,.nightset.inner,.plan.inner,.mood.inner,.index.inner{grid-template-columns:1fr 1fr;align-items:start}.filmDock.glass{bottom:1.4vh;width:47vw;gap:.15em;font-size:14px}.filmcopy{bottom:calc(var(--edge) + 5px)}.filmcopy h2{font-size:22px}.filmcopy p{font-size:13px}.scrub input{bottom:-5px}.states{bottom:.55em}.scene .caption p{font-size:13px}.careMain h2{font-size:11vh}.ending.inner{display:block}.signoff .logo img{width:38vw}.signoff h2{font-size:3vw}.visit{margin-top:7vh}.store figure .zoom{width:22vw}.chapters{grid-template-columns:repeat(3,1fr)}
+}
+@media(max-width:375px){.store p{font-size:.79em}.glass .states button{font-size:12px}.filmDock.glass{width:95%}.identity{gap:6px}#chapter{letter-spacing:-.02em;font-size:11px;padding-left:7px}.menu .chapters h3{font-size:14px}.chapters button{font-size:13px}}
+.route button[data-act=storeMap]{font-size:.9em;color:#edf7de;min-height:44px;margin-top:-.7em;gap:.6em}.route button:hover{color:#fff}.route .rail{margin-top:1.35vh}
+dialog.storeMap{width:min(690px,94vw);background:#10271f;color:var(--ink);padding:clamp(23px,3.2vw,38px);border:1px solid var(--rule)}.storeMap h2{font-size:clamp(23px,2.4vw,32px)}.storeMap p{margin:1em 0 .65em;line-height:1.7;font-size:clamp(14px,1.3vw,17px)}.storeMap small{font-size:13px}.storeMap>svg{width:100%;display:block;margin:1em auto;border-radius:10px;max-height:45dvh}.storeMap a{font-size:clamp(12px,1.05vw,15px)}.storeMap .x{top:12px;right:12px}.storeMap .actions{gap:1.5em;flex-wrap:wrap}
+@media (max-aspect-ratio:1/1) and (min-height:526px){
+ .p-idea .idea:not(body)>.zoom{height:32dvh}.mood .moodpic{height:35dvh}.mood .palette{margin-top:1.65vh}.mood.inner{gap:2.4vh}.plan .zoom{height:27.8vh}.plan li{margin:.64vh 0;line-height:1.29}.plan li small{line-height:1.35}.plan ol{margin:1.1vh 0}.plan .dims{padding-top:.9vh}.plan.inner{gap:1.45vh}.details.inner{gap:2.8vh}.details .midphoto{height:33dvh}.details .macro{height:24dvh}
+ .totPage.inner{gap:1vh}.totPage .sumButtons{margin-top:1vh}.totPage .money{margin-top:.24em}.totPage .inclusion{margin:1.25vh 0 0}.ledger button,.ledger .trip{padding:1.1vh 0}.inclusion p{line-height:1.67}.stages>div{display:grid;grid-template-columns:4.2em 1fr;gap:1.7vw;margin-top:1.5vh;padding-top:1.2vh}.stages p{font-size:.92em;line-height:1.64}.stages b{font-size:1em}.service.inner{gap:2vh}.serviceImage{height:24dvh}
+}
+.editor .qrControl{display:grid;grid-template-columns:1fr auto;align-items:center;gap:1.6em;margin:2em 0;border-top:1px solid var(--rule);padding-top:1.65em}
+.editor .qrControl h3{margin:0 0 .4em}.qrControl>img{width:clamp(88px,11vw,120px);height:auto;aspect-ratio:1;object-fit:contain;background:white;border-radius:6px}.qrbig .mat img{aspect-ratio:1;object-fit:contain}.store figure .zoom img{object-fit:contain}
+.editor .qrControl .link{margin-right:1.5em;font-size:14px}.editor .qrControl small{font-size:13px}.editor .qrControl input{display:none}
+@media(max-aspect-ratio:1/1) and (min-height:526px){.feature>.zoom{height:39dvh}}
+.headerTools{display:flex;align-items:center;gap:10px}
+.audioTools{font-size:var(--sm)}.audioTools button{padding:0 1.05em;gap:.55em}
+#volume{width:clamp(58px,5vw,90px);height:24px;cursor:pointer;accent-color:#e6eddf;margin:0 1.05em 0 0;opacity:.88}
+.audioTools button[aria-pressed=false]:after{content:"";position:absolute;left:.95em;width:1.6em;height:1.5px;transform:rotate(-46deg);background:currentColor;box-shadow:0 1px 1px #173b2c}
+.audioTools [aria-pressed=false]{color:#e8eee6}.audioTools button[aria-pressed=true] .i{filter:drop-shadow(0 0 6px #fff5)}
+.audioTools [data-act=music][aria-pressed=true] .i{animation:warmth 3.2s ease-in-out infinite alternate}
+@keyframes warmth{from{opacity:.76}to{opacity:1;filter:drop-shadow(0 0 4px #fff8)}}
+@media(max-width:1040px){#volume{display:none}.audioTools button{padding:0 .84em}.audioTools button[aria-pressed=false]:after{left:.74em}}
+@media(max-width:760px),(max-height:525px){.audioTools button span{display:none}.audioTools button{padding:0}.audioTools{font-size:14px}.headerTools{gap:5px}.audioTools button[aria-pressed=false]:after{left:calc(50% - .8em)}.z-A .switch button{padding-inline:clamp(8px,2.66vw,18px);font-size:14px;min-width:49px}}
+@media(max-width:475px){header .identity{gap:6px}header #chapter{font-size:11px;max-width:6.2em;padding-left:.6em;line-height:1.45;white-space:normal;word-break:keep-all;overflow-wrap:anywhere}.headerTools .glass button{min-width:39px;min-height:41px}.headerTools .glass{padding:2px}}
+@media(max-width:383px){header #chapter{display:none}}
+@media(max-width:318px){.headerTools{gap:3px}.headerTools .glass button{min-width:33px}.z-A .switch button{min-width:38px;padding-inline:6px}}
+
+.page.p-cover{background-image:none}</style></head><body><div id="app"></div>
+<script type="application/json" id="seed">{"id":"banyiNaturalV2"}</script>
+<script type="application/json" id="soundFiles">{"music":"./once-banyi-1b260ff3/audio/music.mp3","turn":"./once-banyi-1b260ff3/audio/turn.wav","tap":"./once-banyi-1b260ff3/audio/tap.wav"}</script>
+<script type="application/json" id="imgs">{"ACAD":"./once-banyi-1b260ff3/images/ACAD.png","Aday":"./once-banyi-1b260ff3/images/Aday.webp","Afire":"./once-banyi-1b260ff3/images/Afire.webp","Amacro":"./once-banyi-1b260ff3/images/Amacro.webp","Amood":"./once-banyi-1b260ff3/images/Amood.webp","Anight":"./once-banyi-1b260ff3/images/Anight.webp","Aplan":"./once-banyi-1b260ff3/images/Aplan.webp","Aseat":"./once-banyi-1b260ff3/images/Aseat.webp","Asite":"./once-banyi-1b260ff3/images/Asite.webp","Astructure":"./once-banyi-1b260ff3/images/Astructure.webp","BCAD":"./once-banyi-1b260ff3/images/BCAD.png","Bbrand":"./once-banyi-1b260ff3/images/Bbrand.webp","Bday":"./once-banyi-1b260ff3/images/Bday.webp","Bmacro":"./once-banyi-1b260ff3/images/Bmacro.webp","Bmood":"./once-banyi-1b260ff3/images/Bmood.webp","Bnight":"./once-banyi-1b260ff3/images/Bnight.webp","Bplan":"./once-banyi-1b260ff3/images/Bplan.webp","Bseat":"./once-banyi-1b260ff3/images/Bseat.webp","Bsite":"./once-banyi-1b260ff3/images/Bsite.webp","Bstructure":"./once-banyi-1b260ff3/images/Bstructure.webp","Bwindow":"./once-banyi-1b260ff3/images/Bwindow.webp","care":"./once-banyi-1b260ff3/images/care.webp","hero":"./once-banyi-1b260ff3/images/hero.webp","idea":"./once-banyi-1b260ff3/images/idea.webp","modelA":"./once-banyi-1b260ff3/images/modelA.webp","modelAelm":"./once-banyi-1b260ff3/images/modelAelm.webp","modelApillar":"./once-banyi-1b260ff3/images/modelApillar.webp","modelAreverse":"./once-banyi-1b260ff3/images/modelAreverse.webp","modelAtop":"./once-banyi-1b260ff3/images/modelAtop.webp","modelB":"./once-banyi-1b260ff3/images/modelB.webp","modelBreverse":"./once-banyi-1b260ff3/images/modelBreverse.webp","modelBtop":"./once-banyi-1b260ff3/images/modelBtop.webp","once":"./once-banyi-1b260ff3/images/once.png","qr":"./once-banyi-1b260ff3/images/qr.png","service":"./once-banyi-1b260ff3/images/service.webp"}</script>
+<script id="appMain">const dimensions={"ACAD":[1644,1116],"Aday":[1448,1086],"Afire":[1122,1402],"Amacro":[1122,1402],"Amood":[1122,1402],"Anight":[1448,1086],"Aplan":[2230,1997],"Aseat":[1448,1086],"Asite":[1448,1086],"Astructure":[1448,1086],"BCAD":[1578,1266],"Bbrand":[1448,1086],"Bday":[1448,1086],"Bmacro":[1122,1402],"Bmood":[1122,1402],"Bnight":[1448,1086],"Bplan":[2230,1618],"Bseat":[1448,1086],"Bsite":[1447,1087],"Bstructure":[1448,1086],"Bwindow":[1122,1402],"care":[1672,941],"cover":[1672,941],"hero":[1672,941],"idea":[1122,1402],"modelA":[1720,1290],"modelAelm":[1400,1050],"modelApillar":[1400,1050],"modelAreverse":[1400,1050],"modelAtop":[1400,1050],"modelB":[1720,1290],"modelBreverse":[1400,1050],"modelBtop":[1400,1050],"once":[480,84],"qr":[1350,1350],"service":[1122,1402]};
+const pages=[
+ ['cover','封面'],['agenda','方案目录'],['idea','整体空间设计理念'],
+ ['mood','南法咖啡花园','A'],['site','现场勘测','A'],['plan','平面布局','A'],['model','立体模型','A'],['day','日景全貌','A'],['close','伞下与柱边','A'],['hearth','炉边花境','A'],['story','改造推演','A'],
+ ['mood','热带雨林客厅','B'],['site','现场勘测','B'],['plan','平面布局','B'],['model','立体模型','B'],['story','改造推演','B'],['close','林间会客','B'],['brand','花与灯光','B'],
+ ['care','实施与养护'],['service','从进场到交付'],
+ ['quote','南法咖啡花园','A'],['quote','热带雨林客厅','B'],['sum','整体报价'],['end','万植长沙店']
+];
+const groups=[['整体空间设计理念',0,3],['露台 A 改造方案',3,11],['露台 B 改造方案',11,18],['实施与养护',18,20],['整体报价',20,24]];
+const copy={
+ A:{
+  title:'南法咖啡花园',place:'咖啡厅门前',
+  lead:'从吧台走出来，橄榄树的银叶先接住阳光。风吹过亚麻帷幔，光斑从藤编椅背移到老榆木的纹理上。',
+  intro:'沿着原有石径，把南法庄园的长廊缩成几段小花园。花格和香草隔开相邻的座位，客人端着咖啡，可以选一处有阳光的位置，也可以坐进伞下的阴影。',
+  colors:['#f6f0df','#d7c4a6','#ad8050','#758061','#aa9bb8'],palette:'亚麻白　石灰岩　榆木棕　橄榄绿　鼠尾草紫',
+  headline:'让石径留在原处',view:'从咖啡厅望向临栏一侧',
+  survey:'中央石板伸向玻璃栏杆，两侧已有砾石带。临栏一侧视野开阔，角落的方柱占去一部分可用空间。靠窗一侧受斜光照射时，需要留意反光。',
+  strategy:'保留顶棚、铺地和主路。方柱加可拆卸的凹槽柱套，柱边摆两把可移动的藤编单椅。帷幔沿窗分段开合，给门扇及清洁留出空间。',
+  layout:'一条石径，四处停留',
+  keys:[['四人洽谈席','两张双人沙发相向，长圆茶几居中。'],['伞下半圆席','白色花边伞下，半圆座配一张小圆几。'],['罗马柱旁双椅','柱旁两把藤编单椅略向内转，隔花相望。'],['柴薪壁炉','炉口叠放劈柴，万植字标立在右侧花境中。'],['窗边老榆木桌','两把户外藤编椅相向，配法式老榆木长方桌。'],['拱顶小烤炉','备餐台靠外角布置，和主路错开。']],
+  dim:'横向 9,000 ＋ 1,550　纵向 1,250 ＋ 8,100',
+  mass:'从伞下到窗边',
+  modelText:'沿栏杆依次是四人洽谈席、伞下半圆沙发和柱边两把藤椅。石径另一侧，两把户外藤椅隔着老榆木桌相对而坐。',
+  layers:[['高处','原柱外包凹槽柱套，帷幔沿梁起伏'],['视线','花格与白花络石隔开相邻座席'],['脚边','低矮香草和浅色景石收住砾石边缘']],
+  day:'咖啡厅外的午后',dayDesc:'从伞下的半圆沙发到柱边的藤椅，花境沿石径渐次升高，在壁炉两侧收拢。',
+  detailTitle:'白伞下，留一席花影',
+  detail:'半圆沙发顺着白伞的轮廓展开。隔着一段花格，罗马柱旁的两把藤椅可以转向同伴，也可以朝外看风景。',
+  macro:'一杯咖啡和一枝花，刚好放在手边。石面的孔隙、亚麻的织纹，在斜光下格外清楚。',
+  frames:['看原柱、砾石与中央石径的位置。','伞下留半圆沙发，柱边摆两把藤椅。','老榆木桌迎着窗外的光，藤编椅背投下细碎的影子。','暖光掠过柱身，壁炉边的丝柏留下细长的影子。']
+ },
+ B:{
+  title:'热带雨林客厅',place:'展厅木平台',
+  lead:'推开玻璃门，先看见一丛深绿的叶子。绕过去，才发现树荫里还有另一组沙发。',
+  intro:'让防腐木地板从门口一直延伸到三处座席。散尾葵在中间撑起树冠，蕨叶从梁下垂落。只在少数叶隙里露出天堂鸟的橙色，和窗边的陶土色软椅呼应。',
+  colors:['#e6dac4','#ab5e39','#db8637','#5c7848','#253e30'],palette:'燕麦白　陶土棕　鹤望兰橙　蕨绿　深叶绿',
+  headline:'把木平台留给步行',view:'由平台外侧望向展厅玻璃门',
+  survey:'防腐木铺装完整，梁下空间连通。门前到栏杆之间几乎没有遮挡，进门就能看见整个平台。大桌放在中央，容易挤占通道。',
+  strategy:'沿用原木地板，用带托盘的独立种植模块围出三处座席。高植岛偏向栏杆，玻璃门前留出转身和通行的空间。',
+  layout:'三组座席，错开视线',
+  keys:[['临窗双人席','陶土色小沙发配石几，面向植岛。'],['弧形会客区','奶白弧形沙发搭配单椅和木茶几。'],['中部植岛','用散尾葵和龟背竹挡住相邻两桌的视线。'],['双人休闲卡座','借叶丛围出安静角落，配小桌与单椅。'],['两侧垂植','长叶蕨和绿萝沿梁下垂，避开门口。']],
+  dim:'横向 1,550 ＋ 9,000　纵向 6,000 ＋ 1,250',
+  mass:'从树冠到木地板',modelText:'原先摆长桌的位置，改成两处由植岛隔开的会客区。第三组双人席沿窗摆放，透过散尾葵的叶隙，三处座席仍能看见彼此的灯光。',
+  layers:[['上层','沿梁错落布置八组垂吊植物'],['中层','散尾葵围合，开花鹤望兰点色'],['下层','龟背竹、巢蕨和球灯沿木平台收边']],
+  detailTitle:'坐进树荫里',
+  detail:'弧形沙发沿着植岛收拢，单椅可以转向同伴，也可以朝向远处。低木几把茶具留在手边，坐下后，叶子恰好挡住邻桌。',
+  macro:'窗边只放两把陶土色软椅。透过玻璃看去，这一抹暖色把室内的家具和露台连在一起。',
+  frames:['保留木平台、玻璃门和上方的梁架。','中部植岛把三组座席的视线错开。','叶隙里的橙花与陶土色双椅彼此呼应。','低位球灯沿步道亮起，桌边的小灯只照亮手边。']
+ }
+};
+
+'use strict';
+const $=(s,el=document)=>el.querySelector(s),$$=(s,el=document)=>[...el.querySelectorAll(s)],pad=n=>('0'+n).slice(-2);
+const imgs=JSON.parse($('#imgs').textContent), P=JSON.parse($('#seed').textContent), reduce=matchMedia('(prefers-reduced-motion:reduce)');
+function icon(k){
+const shapes={music:'M10 17V5l10-2v12 M10 9l10-2 M10 17a3.5 2.8 0 1 1-7 0 3.5 2.8 0 1 1 7 0 M20 15a3.5 2.8 0 1 1-7 0 3.5 2.8 0 1 1 7 0',fx:'M3 10v4M7.5 6v12M12 3v18M16.5 7v10M21 10v4',play:'M7 4 L20 12 7 20Z',pause:'M8 5v14 M16 5v14',pin:'M12 22s8-7.75 8-13a8 8 0 1 0-16 0c0 5.25 8 13 8 13z M15 9a3 3 0 1 1-6 0 3 3 0 1 1 6 0',next:'M3 12h18m-7-7 7 7-7 7',prev:'M21 12H3m7-7-7 7 7 7',grid:'M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z',full:'M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5',exit:'M9 4v5H4m16 0h-5V4m0 16v-5h5M4 15h5v5',close:'M5 5l14 14M19 5 5 19',open:'M9 4H4v5m11 11h5v-5M4 4l5 5m6 6 5 5M14 4h6v6m-10 10H4v-6M4 20 20 4',pull:'M8 7l-5 5 5 5m8-10 5 5-5 5',add:'M12 4v16M4 12h16',minus:'M4 12h16',turn:'M7 9 4 6l3-3M4 6h11a7 7 0 1 1-6.5 10',download:'M4 15v5h16v-5M12 3v12m-5-5 5 5 5-5',edit:'M3 21l4.5-1L21 6.5 17.5 3 4 16.5 3 21ZM14.5 6l3.5 3.5'};
+return '<svg class="i" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="'+shapes[k]+'"/></svg>'
+}
+const pic=(k,alt='',cls='')=>'<img '+(k==='hero'?'fetchpriority="high" ':'')+'class="'+cls+'" src="'+imgs[k]+'" alt="'+alt+'" draggable="false" width="1200" height="900">',
+ logo=()=>'<button type="button" class="logo" data-act="edit" title="编辑造景报价" aria-label="ONCE 万植，编辑造景报价">'+pic('once','ONCE 万植')+'</button>',
+ tool=(id,ico,name,show=false)=>'<button data-act="'+id+'" title="'+name+'" aria-label="'+name+'">'+icon(ico)+(show?'<span>'+name+'</span>':'')+'</button>',
+ action=(id,v,ic='open')=>'<button class="link" data-act="'+id+'">'+icon(ic)+v+'</button>',
+ zoom=(k,alt,inside='',cl='')=>'<button class="zoom '+cl+'" data-act="see" data-key="'+k+'" aria-label="放大查看'+alt+'">'+art(k,alt)+inside+'</button>',
+ label=(text)=>'<div class="over">'+text+'</div>';
+const art=(k,alt='')=>pic(k,alt);
+let garden,slide=-1,lightbox=0,swipe=null,film;
+const root=$('#app');
+root.innerHTML=`
+<a class="skip" href="#stage">跳至本页内容</a>
+<main id="stage" tabindex="-1"></main>
+<header><div class="identity">${logo()}<span id="chapter"></span></div><div class="headerTools"><div class="audioTools glass">${tool("music","music","音乐",true)}<input type="range" id="volume" aria-label="音乐音量" min="0" max="100" value="32"><i></i>${tool("fx","fx","音效",true)}</div><div class="tools glass">${tool('toc','grid','目录',true)}<i></i>${tool('full','full','全屏')}</div></div></header>
+<footer><button id="count" data-act="toc" aria-label="查看演示目录"><b>01</b><span><i></i></span><em>${pad(pages.length)}</em></button><nav class="glass" aria-label="翻页">${tool('back','prev','上一页')}<i></i>${tool('forward','next','下一页')}</nav></footer>
+<dialog id="modal" aria-labelledby="dialogTitle"></dialog>
+<div class="sr" aria-live="polite" id="status"></div><div role="status" id="toast"></div>`;
+const stage=$('#stage'),modal=$('#modal');
+function cover(){return `<div class="hero">${pic('hero','林间光束落在弧形沙发与意式皮椅上','abs')}<div class="sun abs"></div><div class="canopy abs"></div><div class="lockup"><div class="couple">${logo()}<span aria-hidden="true">×</span><strong>半意空间</strong></div><h1 aria-label="ONCE 万植 × 半意空间绿植造景方案">绿植造景方案</h1><p>让空间自然生长</p></div></div>`}
+function agenda(){return `<div class="index inner"><h2>目录</h2><div class="contents">${groups.map(([s,a,e],i)=>'<button data-act="go" data-i="'+(i===0?2:a)+'"><small>'+pad(i+1)+'</small><span>'+s+'</span>'+icon('next')+'</button>').join('')}</div></div>`}
+function idea(){return `<div class="idea"><div class="prose"><h2>自然主义·与家生长</h2>
+<p>在半意的意式家居展厅，试一把椅子，可以从坐下来喝杯咖啡开始。背靠柔软的皮面，看叶影慢慢掠过扶手，客人更容易想象自己在家读书、待客的样子。</p>
+<p>万植把两处露台连成展厅里的「第四空间」。南法花园留给喝咖啡、拍照和交谈的人，雨林客厅留给想安静片刻的人。植物挡住邻桌的视线，也让选购的节奏慢下来。</p>
+<div class="offer"><b>万植服务</b><span>规划动线与座席、选配植物、现场造景及养护交接</span></div></div>${zoom('idea','光影下的意式单椅与石质边几')}</div>`}
+function mood(z,t){return `<div class="mood inner"><div class="brief"><div class="location">露台 ${z}　 /　${t.place}</div><h2>${t.title}</h2><p>${t.lead}</p><p>${t.intro}</p><div class="palette"><div>${t.colors.map(c=>'<b style="background:'+c+'"></b>').join('')}</div>${t.palette}</div></div>
+${zoom(z+'mood',t.title+'意向','', 'moodpic')}</div>`}
+function site(z,t){return `<div class="survey inner"><figure>${zoom(z+'site',t.view,'','largeSite')}<figcaption>${t.view}　·　现场照片已清理杂物</figcaption></figure>
+<div class="brief"><h2>${t.headline}</h2><p>${t.survey}</p><p>${t.strategy}</p>${action('cad','查看原始尺寸图')}</div></div>`}
+function plan(z,t){return `<div class="plan inner">${zoom(z+'plan',t.title+'平面布置图')}<div class="brief"><h2>${t.layout}</h2><ol>${t.keys.map(([a,b],i)=>'<li><span>'+(i+1)+'</span><div><b>'+a+'</b><small>'+b+'</small></div></li>').join('')}</ol><div class="dims">原图分段尺寸　/　mm<br>${t.dim}<br>含轴距与外挑段，净尺寸以现场复尺为准。</div><div class="actions">${action('plan','放大平面')}${action('cad','原始尺寸图')}</div></div></div>`}
+function model(z,t){return `<div class="model inner"><div class="sandbox"><div id="garden" aria-label="露台${z}可拖动三维模型">${pic('model'+z,'轴测模型图','poster')}</div>
+<div class="switch glass">${[['axon','轴测'],['top','俯视'],['reverse','反向'],...z==='A'?[['pillar','柱边'],['elm','窗边']]:[]].map(([k,l],i)=>'<button data-act="view" data-key="'+k+'" aria-pressed="'+!i+'">'+l+'</button>').join('')}</div></div><div class="brief"><h2>${t.mass}</h2><p>${t.modelText}</p><dl>${t.layers.map(([a,b])=>'<div><dt>'+a+'</dt><dd>'+b+'</dd></div>').join('')}</dl>
+<small id="guide">拖动模型可旋转视角。顶棚与玻璃立面作剖切展示。</small></div></div>`}
+function scene(z,t){return `<div class="scene">${zoom(z+'day',t.title+'日景全景','','background')}<div class="caption"><h2>${t.day}</h2><p>${t.dayDesc}</p></div><div class="sceneBtn">${action('whole','查看全图')}</div></div>`}
+function closeup(z,t){return `<div class="details inner">${zoom(z+'seat',t.detailTitle,'','midphoto')}<div class="detailcopy"><h2>${t.detailTitle}</h2><p>${t.detail}</p><div class="macro">${zoom(z==='A'?'Amacro':'Bwindow',z==='A'?'杯与桌面':'临窗双椅')}<p>${t.macro}</p></div></div></div>`}
+function hearth(){return `<div class="feature inner">${zoom('Afire','壁炉、万植独立字标与拱顶烤炉')}<div class="brief"><h2>石炉旁的香草花境</h2><p>一对丝柏收住石径尽头的视线。古典石炉里叠放劈柴，两侧以陶罐、白绣球和浅色景石压低轮廓。迷迭香和鼠尾草沿路散开，坐得近才闻得到香气。</p><p>石炉和拱顶烤炉之间，万植的独立字标从丝柏下的花丛里微微露出。字脚藏进叶子里，枝叶的影子落在字面上。</p><div class="fine">炉膛以木柴陈设。烤炉、烧烤或明火使用须另行核实物业许可、消防条件与排烟方案。</div></div></div>`}
+function brand(){return `<div class="nightset inner"><div class="detailcopy"><h2>叶间一点橙，<br>入夜一盏灯。</h2><p>开花的鹤望兰只在转角探出叶面。到了晚上，借球灯的低位暖光勾出木平台的边缘。</p><p>把万植的独立发光字低低地放进蕨丛，让叶片遮住支脚。从桌边望去，字与叶子落在同一层光里。</p></div><div class="nightpics">${zoom('Bmacro','开花鹤望兰')}${zoom('Bbrand','万植独立发光字与地灯')}</div></div>`}
+const timeline=['site','structure','day','night'],frameTitles=['现场','结构','日景','夜景'];
+function story(z,t){return `<div class="film abs"><div class="stills abs">${timeline.map((s,i)=>pic(z+s,t.title+frameTitles[i],'abs')).join('')}</div>
+<div class="filmcopy"><h2>${t.title}</h2><p>${t.frames[0]}</p></div><div class="filmDock glass">
+${tool('play','play','播放推演')}
+<div class="scrub"><div class="states">${frameTitles.map((s,i)=>'<button data-act="phase" data-i="'+i+'" aria-pressed="'+!i+'">'+s+'</button>').join('')}</div>
+<input type="range" min="0" max="3000" step="1" value="0" aria-label="滑动查看从现场到夜景的过渡" aria-valuetext="现场"></div>${tool('enlargePhase','open','查看当前阶段全图')}</div></div>`}
+function activateFilm(page,z){
+ const slides=$$('.stills img',page),line=$('.scrub input',page),toggle=$('[data-act=play]',page),tags=$$('.states button',page),caption=$('.filmcopy p',page);
+ let active=-1,progress=0,playing=false,frame=0,begin=0,from=0;
+ const ease=x=>x*x*(3-2*x),clamp=x=>Math.min(1,Math.max(x,0));
+ function paint(x){
+  progress=x;line.value=Math.round(x*1000);
+  line.style.setProperty('--fill',x*100/3+'%');
+  slides.forEach((el,i)=>el.style.opacity=i===0?1:clamp(x+1-i));
+  const idx=Math.round(x);
+  if(idx!==active){
+   active=idx;caption.textContent=copy[z].frames[idx];line.setAttribute('aria-valuetext',frameTitles[idx]);
+   tags.forEach((el,i)=>el.setAttribute('aria-pressed',i===active));
+   if(!reduce.matches)caption.animate([{opacity:.28,transform:'translateY(4px)'},{opacity:1,transform:'none'}],{duration:310})
+  }
+ }
+ function stop(){cancelAnimationFrame(frame);playing=false;toggle.innerHTML=icon('play');toggle.title=toggle.ariaLabel=progress===3?'重播推演':'继续播放'}
+ function tick(now){
+  if(!playing)return;
+  if(document.hidden||modal.open){stop();return}
+  if(slides.some(img=>!img.complete)){frame=requestAnimationFrame(tick);return}
+  if(!begin)begin=now;
+  const u=(now-begin)/4700+from,n=Math.floor(u);
+  if(n>=3){paint(3);stop();return}
+  paint(n+ease(clamp(((u-n)-.51)/.49)));frame=requestAnimationFrame(tick)
+ }
+ function play(){
+  if(playing){stop();return}
+  stop();if(progress>=2.999)paint(0);
+  const i=Math.floor(progress),f=progress-i;
+  from=f>0?i+.51+.49*(.5-Math.sin(Math.asin(1-2*f)/3)):i;
+  playing=true;begin=0;toggle.innerHTML=icon('pause');toggle.title=toggle.ariaLabel='暂停推演';frame=requestAnimationFrame(tick)
+ }
+ function move(x){
+  stop();let a=progress;
+  if(reduce.matches||a===x){paint(x);return}
+  let start=performance.now(),duration=Math.abs(a-x)>1?980:690;
+  const step=now=>{let u=clamp((now-start)/duration);paint(a+(x-a)*ease(u));if(u<1)frame=requestAnimationFrame(step)};
+  frame=requestAnimationFrame(step)
+ }
+ line.addEventListener('pointerdown',stop);line.addEventListener('input',e=>{stop();paint(e.target.valueAsNumber/1000)});
+ line.addEventListener('keydown',e=>{if(['ArrowRight','ArrowUp','ArrowLeft','ArrowDown'].includes(e.key)){e.preventDefault();move(Math.max(0,Math.min(3,active+(['ArrowRight','ArrowUp'].includes(e.key)?1:-1))))}});
+ paint(0);if(!reduce.matches)play();
+ return {stop,play,move,open(){stop();paint(active);enlarge(z+timeline[active],copy[z].title+' · '+frameTitles[active])}};
+}
+function care(){return `<div class="careMain abs">${pic('care','养护人员托起蕨叶检查叶面','abs')}<div><h2>实施与养护</h2><p>花园交付以后，<br>光照、温度和水分仍在改变它的样子。</p></div></div>`}
+function service(){return `<div class="service inner"><div class="brief"><h2>从选苗到日常照料</h2>
+<div class="stages"><div><b>进场前</b><p>复尺并标出门扇、排水口和检修范围，记录日照与风口。和物业、结构专业人员确认荷载和吊点，按实地条件定苗、定盆。</p></div>
+<div><b>布置时</b><p>先保护地面。A 区定好橄榄树和丝柏，再用香草、景石收边。B 区从植岛向外铺蕨，确认吊挂条件后安装垂盆。试走动线，检查排水与夜间照明。</p></div>
+<div><b>交付后</b><p>按区移交植物清单和养护记录。浇水前分别检查香草与蕨类的基质，及时倒净托盘积水。定期复查吊盆固定，降温前安排热带植物移入室内。</p></div></div></div>
+<div class="serviceImage">${zoom('service','香草、剪枝工具与养护工作台')}</div></div>`}
+function end(){
+ return `<div class="ending inner"><div class="signoff">${logo()}<h2>自然主义与家生长</h2></div>
+ <div class="visit"><div class="store"><div><h3>万植长沙店</h3><p>长沙市岳麓区西湖公园<br>IN PARK 城市浮岛 A14 号</p><a class="link" target="_blank" rel="noopener" href="https://uri.amap.com/search?keyword=%E5%A4%A7%E6%B1%89%E5%8F%8B%E9%98%BFINPark&city=%E9%95%BF%E6%B2%99%E5%B8%82&view=map">${icon('pin')}高德地图查看园区</a></div><figure>${zoom('qr','长沙店微信二维码')}<figcaption>扫码联系万植</figcaption></figure></div>
+ <div class="route"><button data-act="storeMap">到店示意图 ${icon('open')}</button>
+ <div class="rail"><div><i></i><span>地铁 2 号线</span><small>西湖公园站 3 号口</small></div><div><i></i><span>IN PARK</span><small>城市浮岛</small></div><div><i></i><span>A14</span><small>万植长沙店</small></div></div></div></div></div>`
+}
+function render(type,z){
+ const t=copy[z];
+ switch(type){
+ case'cover':return cover();case'agenda':return agenda();case'idea':return idea();case'mood':return mood(z,t);case'site':return site(z,t);case'plan':return plan(z,t);case'model':return model(z,t);case'day':return scene(z,t);case'close':return closeup(z,t);case'hearth':return hearth();case'brand':return brand();case'story':return story(z,t);case'care':return care();case'service':return service();case'quote':return quote(z,t);case'sum':return summary();case'end':return end()
+ }
+}
+function storeMap(){
+ const link=$('.store a').href;
+ show('storeMap',xbutton()+`<h2 id="dialogTitle">万植长沙店</h2>
+ <p>长沙市岳麓区西湖公园 IN PARK 城市浮岛 A14 号</p>
+ <svg viewBox="0 0 680 365" role="img" aria-label="西湖公园站三号口位于枫林一路与白云路交叉口西北角，连接 IN PARK 一层。进园寻找 A14 号。">
+ <rect width="680" height="365" fill="#102d22"/>
+ <path fill="#193d2d" d="M0 0H502V241H0Z"/>
+ <path d="M0 0H487C397 75 330 8 252 81S104 99 0 129Z" fill="#194942"/>
+ <path d="M0 134C107 103 176 154 257 87S393 83 494 0M0 143C113 112 177 164 264 92S390 96 502 5" stroke="#b9d5b1" fill="none" stroke-opacity=".23" stroke-width="1.4"/>
+ <path d="M-5 287H690M548 -10V380" stroke="#5c7866" stroke-width="63"/>
+ <path d="M-5 287H690M548 -10V380" stroke="#374f42" stroke-width="60"/>
+ <g fill="#e6efdf" text-anchor="middle" font-size="20" font-family="inherit">
+ <text x="169" y="62" letter-spacing="9">西湖公园</text>
+ <text x="174" y="296" letter-spacing="9">枫林一路</text>
+ <text transform="translate(541,130) rotate(90)" letter-spacing="9">白云路</text>
+ <path d="M350 150H68V236H350Z" fill="#2a533b" stroke="#c3ddaf" stroke-opacity=".55" stroke-dasharray="4 5"/>
+ <text x="209" y="184" font-weight="600">IN PARK　城市浮岛</text>
+ <text x="209" y="216" fill="#ffdda2" font-weight="550">A14　万植长沙店</text>
+ <path d="M472 224H398Q386 224 386 212V205Q386 193 374 193H352" stroke="#fff1c8" fill="none" stroke-width="3"/>
+ <path d="M362 185L352 193 362 201" stroke="#fff1c8" fill="none" stroke-width="3"/>
+ <circle cx="472" cy="224" r="14" fill="#e9edbf"/><text x="472" y="230" fill="#173527" font-weight="600" font-size="17">3</text>
+ <text x="426" y="294" font-weight="600">西湖公园站</text>
+ <text x="439" y="176" font-size="19">3 号口</text>
+ <text x="449" y="343" font-size="16">地铁 2 号线</text>
+ <text x="626" y="46" font-size="16">北</text><path d="M626 57L616 89 626 83 636 89Z" fill="#d9e8c6"/>
+ </g></svg>
+ <p>地铁 2 号线西湖公园站 3 号口通往园区一层。进园后按导览前往 A14 号。</p><small>到店示意图，不按比例绘制。图中标注为园区入口，店铺位置以园区指引为准。</small>
+ <div class="actions"><a class="link" href="${link}" target="_blank" rel="noopener">${icon('pin')}高德地图查看园区</a><a class="link" href="https://m.thepaper.cn/newsDetail_forward_23983122" target="_blank" rel="noopener">地铁出口信息${icon('open')}</a></div>`)
+}
+function setPage(i,instant=false){
+ if(i<0||i>=pages.length||i===slide&&!instant)return;
+ if(!instant&&slide>=0)soundtrack.flip();
+ if(film){film.stop();film=null}
+ const previous=slide,dir=i>slide?1:-1;slide=i;
+ const [kind,name,z]=pages[i],full=['cover','day','story','care'].includes(kind);
+ const old=$('.current',stage),page=document.createElement('section');page.className='page current p-'+kind+' z-'+z;
+ page.innerHTML=render(kind,z);page.setAttribute('aria-label',name);page.dataset.n=i;
+ if(garden){garden.destroy();garden=null}
+ $$('.leaving',stage).forEach(e=>e.remove());
+ if(old){old.classList.remove('current');old.classList.add('leaving');old.inert=true}
+ stage.append(page);
+ document.body.className=(full?'onPhoto ':'')+kind+(kind==='mood'&&z==='B'?' forest':'');
+ $('#chapter').textContent=(z?'露台 '+z+'　 /　':'')+(kind==='mood'?'设计理念':kind==='quote'?'造景报价':name);
+ $('#count b').textContent=pad(i+1);$('#count i').style.transform='scaleX('+((i+1)/pages.length)+')';
+ $('[data-act="back"]').disabled=i===0;
+ const f=$('[data-act="forward"]');f.innerHTML=icon(i===pages.length-1?'turn':'next');f.title=f.ariaLabel=i===pages.length-1?'返回封面':'下一页';
+ $('#status').textContent='第 '+(i+1)+' 页，'+(z?'露台 '+z+'，':'')+name;
+ if(location.hash||i)try{history.replaceState(null,'','#'+(i+1))}catch{}
+ if(!instant&&!reduce.matches&&previous>=0){
+ const opts={duration:460,easing:'cubic-bezier(.21,.75,.19,1)',fill:'both'};
+ if(old){const fade=old.animate([{transform:'none',opacity:1},{transform:'translateX('+(-dir*2.2)+'%) scale(.986)',opacity:0}],{...opts,duration:330});fade.onfinish=()=>old.remove()}
+ if(dir&&previous>=0){const pane=document.createElement('div');pane.className='pageGlass';page.appendChild(pane);
+ const glare=pane.animate([{opacity:0,transform:'translateX('+(-dir*80)+'%) skewX(-12deg)'},{opacity:.72,offset:.27},{opacity:0,transform:'translateX('+(dir*540)+'%) skewX(-12deg)'}],{duration:550,easing:'cubic-bezier(.28,.54,.32,1)'});glare.onfinish=()=>pane.remove()}
+ const anim=page.animate([{opacity:0,transform:'translateX('+(dir*3.3)+'%) scale(1.014)'},{opacity:1,transform:'none'}],opts);
+ anim.onfinish=()=>anim.cancel();
+ }else old?.remove();
+ if(kind==='model')attachGarden(page,z);
+ if(kind==='story')film=activateFilm(page,z);
+}
+const assetRoot='./once-banyi-1b260ff3/';
+const modelFile=assetRoot+'js/terraces.js';
+const plantFile=assetRoot+'images/cover.webp';
+async function getResource(path){
+ const r=await fetch(path);
+ if(!r.ok)throw Error('Resource '+r.status);
+ return r
+}
+let libraryLoad=null;
+function loadGarden(){
+ if(window.createGarden)return Promise.resolve();
+ if(!libraryLoad)libraryLoad=new Promise((resolve,reject)=>{
+  const s=document.createElement('script');s.src=modelFile;s.async=true;
+  const failed=()=>{s.remove();libraryLoad=null;reject(Error('3D'))};
+  s.onload=()=>{if(window.createGarden)resolve();else failed()};
+  s.onerror=failed;document.head.appendChild(s)
+ });
+ return libraryLoad
+}
+function attachGarden(page,z){
+ const host=$('#garden',page);
+ const current=()=>page.classList.contains('current')&&page.isConnected;
+ const fallback=()=>{if(!current())return;$('#guide',page).textContent='使用下方按钮切换模型视角。顶棚与玻璃立面作剖切展示。';host.dataset.flat='true';$('.poster',host).hidden=false;$('canvas',host)?.remove()};
+ if(!window.WebGL2RenderingContext)return fallback();
+ const build=()=>{if(!current()||garden)return;
+ try{garden=window.createGarden(host,z);if(page.dataset.pending)garden.setView(page.dataset.pending);requestAnimationFrame(()=>requestAnimationFrame(()=>{if($('canvas',host))$('.poster',host).hidden=true}))}catch(e){fallback()}};
+ const ready=loadGarden();
+ ready.catch(fallback);
+ const start=()=>ready.then(build,()=>{});
+ setTimeout(start,reduce.matches?10:460);host.addEventListener('pointerdown',start,{once:true});
+}
+
+function toast(s){let el=$('#toast');el.textContent=s;el.classList.add('visible');clearTimeout(toast.timer);toast.timer=setTimeout(()=>el.classList.remove('visible'),3000)}
+function show(kind,html){film?.stop();modal.className=kind;modal.innerHTML=html;if(!modal.open)modal.showModal();modal.scrollTop=0}
+const xbutton=()=>'<div class="x glass">'+tool('close','close','关闭')+'</div>';
+function menu(){
+ show('menu',xbutton()+'<h2 id="dialogTitle">方案目录</h2><div class="chapters">'+groups.map(([title,l,r])=>'<div><h3>'+title+'</h3>'+pages.slice(l,r).map((p,i)=>'<button data-act="go" data-i="'+(l+i)+'" '+(l+i===slide?'aria-current="page"':'')+'><small>'+pad(l+i+1)+'</small>'+p[1]+'</button>').join('')+'</div>').join('')+'</div><div class="menuBottom"><small>方向键或左右轻扫翻页　·　按 Esc 关闭弹窗</small>'+action('edit','编辑造景报价','edit')+'</div>')
+}
+function enlarge(k,desc){
+ lightbox=1;
+ const size=dimensions[k]||[4,3];
+ show(k==='qr'?'bigpic qrbig':'bigpic','<h2 id="dialogTitle" class="sr">'+desc+'</h2>'+xbutton()+'<div class="pan"><div class="mat" style="--ar:'+size[0]/size[1]+'">'+art(k,desc)+'</div></div><div class="zoomTools glass">'+tool('smaller','minus','缩小')+'<button data-act="resetzoom">100%</button>'+tool('bigger','add','放大')+'</div>')
+}
+function resizeArt(v){lightbox=Math.min(3.5,Math.max(1,v));const mat=$('.mat'),pan=$('.pan');mat.style.setProperty('--mag',lightbox);$('[data-act="resetzoom"]').textContent=Math.round(lightbox*100)+'%';pan.scrollTo((pan.scrollWidth-pan.clientWidth)/2,(pan.scrollHeight-pan.clientHeight)/2)}
+function changePage(n){if(modal.open)return;setPage(n)}
+function fullScreen(){
+ if(document.fullscreenElement||document.webkitFullscreenElement){(document.exitFullscreen||document.webkitExitFullscreen)?.call(document);return}
+ let el=document.documentElement,fn=el.requestFullscreen||el.webkitRequestFullscreen;if(fn){let promise=fn.call(el);promise?.catch(()=>toast('当前窗口不支持全屏，请在浏览器中打开'))}else toast('当前浏览器不支持全屏，请横屏观看')
+}
+function fullLabel(){let y=!!(document.fullscreenElement||document.webkitFullscreenElement),b=$('[data-act="full"]');b.innerHTML=icon(y?'exit':'full');b.ariaLabel=b.title=y?'退出全屏':'全屏'}
+document.addEventListener('fullscreenchange',fullLabel);document.addEventListener('webkitfullscreenchange',fullLabel);
+document.addEventListener('click',e=>{
+ const b=e.target.closest('[data-act]');if(!b)return;
+ const {act,key,i,val}=b.dataset,[type,n,z]=pages[slide],page=$('.current');
+ if(act==='go'){if(modal.open)modal.close();setPage(+i)}
+ else if(act==='back')changePage(slide-1);
+ else if(act==='forward')changePage((slide+1)%pages.length);
+ else if(act==='toc')menu();
+ else if(act==='close')dismiss();
+ else if(act==='full')fullScreen();
+ else if(act==='see')enlarge(key,b.getAttribute('aria-label').slice(4));
+ else if(act==='whole')enlarge(z+type,n);
+ else if(act==='cad'||act==='plan')enlarge(z+(act==='cad'?'CAD':'plan'),act==='cad'?'原始尺寸图':'平面布置图');
+ else if(act==='storeMap')storeMap();
+ else if(act==='play')film?.play();
+ else if(act==='phase')film?.move(+i);
+ else if(act==='enlargePhase')film?.open();
+ else if(act==='bigger'||act==='smaller'||act==='resetzoom')resizeArt(act==='resetzoom'?1:lightbox+(act==='bigger'?.5:-.5));
+ else if(act==='view'){$$('.switch button',page).forEach(x=>x.setAttribute('aria-pressed',x===b));if(garden)garden.setView(key);else{$('.poster',page).src=imgs['model'+z+(key==='axon'?'':key)];page.dataset.pending=key}}
+ else handleQuote(act,b)
+});
+modal.addEventListener('cancel',e=>{e.preventDefault();dismiss()});
+modal.addEventListener('click',e=>{if(e.target===modal){let r=modal.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dismiss()}});
+document.addEventListener('keydown',e=>{
+ if(e.defaultPrevented||e.ctrlKey||e.metaKey||e.altKey)return;
+ if(modal.open){if(modal.classList.contains('bigpic')&&(e.key==='+'||e.key==='-'))resizeArt(lightbox+(e.key==='+'?.5:-.5));return}
+ if(e.target.matches('input,textarea,select,[contenteditable]'))return;
+ if(e.key===' '&&e.target.closest('button,a'))return;
+ if(e.key===' '&&film){e.preventDefault();film.play();return}
+ let dir=['ArrowRight','PageDown',' '].includes(e.key)?1:['ArrowLeft','PageUp'].includes(e.key)?-1:0;
+ if(dir){e.preventDefault();changePage(slide+dir)}
+ if(e.key==='Home'||e.key==='End'){e.preventDefault();changePage(e.key==='Home'?0:pages.length-1)}
+ if(e.key.toLowerCase()==='f')fullScreen();
+ if(e.key.toLowerCase()==='m')menu()
+});
+document.addEventListener('pointerdown',e=>{
+ const lens=e.target.closest('.glass button');if(!lens||reduce.matches||lens.disabled)return;
+ const parent=lens.parentElement;
+ const sheen=document.createElement('span');sheen.className='shine';parent.appendChild(sheen);
+ const dx=lens.offsetLeft+lens.offsetWidth/2;sheen.style.left=dx+'px';
+ const glint=sheen.animate([{opacity:.64,transform:'translateX(-50%) scaleX(.22) scaleY(.6)'},{opacity:.94,transform:'translateX(-50%) scaleX(1.32) scaleY(1)',offset:.43},{opacity:0,transform:'translateX(-50%) scaleX(1.7) scaleY(.93)'}],{duration:480,easing:'cubic-bezier(.23,.82,.38,1)'});
+ glint.onfinish=()=>sheen.remove()
+});
+stage.addEventListener('touchstart',e=>{swipe=e.touches.length!==1||e.target.closest('input,#garden,.filmDock,.tablewrap,.switch')?null:e.touches[0]},{passive:true});
+stage.addEventListener('touchend',e=>{if(!swipe)return;let p=e.changedTouches[0],dx=p.clientX-swipe.clientX,dy=p.clientY-swipe.clientY;swipe=null;if(Math.abs(dx)>55&&Math.abs(dx)>Math.abs(dy)*1.7)changePage(slide+(dx<0?1:-1))},{passive:true});
+window.addEventListener('hashchange',()=>{if(!modal.open)setPage(readHash())});
+function readHash(){let n=Number(location.hash.slice(1));return Number.isInteger(n)&&n>0&&n<=pages.length?n-1:0}
+
+function localPlayback(tracks){
+ const music=$('[data-act="music"]'),fx=$('[data-act="fx"]'),volume=$('#volume');
+ const clips={};let auto=true,effects=true,enabled=false,last=-200,pausedOnHide=false;
+ const get=k=>{
+  if(!clips[k]){
+   const a=new Audio();a.preload='none';a.loop=k==='music';a.setAttribute('playsinline','');a.src=tracks[k];clips[k]=a;
+  }
+  return clips[k]
+ };
+ function update(){
+  for(const [button,on,label] of [[music,enabled,'音乐'],[fx,effects,'音效']]){
+   button.setAttribute('aria-pressed',String(on));button.title=on?'关闭'+label:'开启'+label;button.setAttribute('aria-label',button.title)
+  }
+ }
+ function start(){
+  if(!enabled||document.hidden)return;
+  const a=get('music');a.volume=+volume.value/100;
+  if(a.paused)a.play().catch(e=>{if(e.name==='AbortError')return;enabled=false;update();toast('请点右上角音乐按钮重试，或通过网页链接打开')})
+ }
+ function cue(k){
+  const now=performance.now();if(!effects||document.hidden||now-last<50)return;
+  last=now;const a=get(k);a.volume=k==='turn'?.59:.235;
+  if(a.readyState)a.currentTime=0;a.play().catch(()=>{})
+ }
+ music.addEventListener('click',()=>{enabled=!enabled;auto=false;update();if(enabled)start();else clips.music?.pause()});
+ fx.addEventListener('click',()=>{effects=!effects;update();cue('tap')});
+ volume.addEventListener('input',()=>{if(+volume.value>0){auto=false;enabled=true;update()}start()});
+ document.addEventListener('click',e=>{const b=e.target.closest('button,a');if(b&&!b.disabled&&!['fx','go','back','forward'].includes(b.dataset.act))cue('tap')},true);
+ document.addEventListener('visibilitychange',()=>{if(document.hidden){pausedOnHide=enabled;clips.music?.pause()}else if(pausedOnHide)start()});
+ window.addEventListener('pagehide',()=>clips.music?.pause());window.addEventListener('pageshow',start);update();
+ return {flip(){cue('turn');if(auto){auto=false;enabled=true;update()}start()},get state(){return {playing:!!clips.music&&!clips.music.paused,enabled,effects,time:clips.music?.currentTime||0,level:clips.music?.volume}}}
+}
+
+const soundtrack=(()=>{
+ const data=JSON.parse(document.getElementById('soundFiles').textContent);
+ if(location.protocol==='file:'&&!data.music.startsWith('data:'))return localPlayback(data);
+ const C=window.AudioContext||window.webkitAudioContext;
+ const music=document.querySelector('[data-act="music"]'),fx=document.querySelector('[data-act="fx"]');
+ let ctx, bus,source=null,auto=true,enabled=false,effects=true,loading=false;
+ let offset=0,startAt=0,lastFx=-100,hidden=false,buffer;
+ const cache={};
+ function showState(){
+  for(const [control,on,label] of [[music,enabled,'音乐'],[fx,effects,'音效']]){
+   control.setAttribute('aria-pressed',String(on));
+   control.title=on?'关闭'+label:'开启'+label;
+   control.setAttribute('aria-label',control.title);
+  }
+ }
+ function unlock(){
+  if(!C)return false;
+  if(!ctx){ctx=new C();bus=ctx.createGain();bus.gain.value=.001;bus.connect(ctx.destination)}
+  if(ctx.state==='suspended'||ctx.state==='interrupted')ctx.resume().catch(()=>{});
+  return true;
+ }
+ function decode(k){
+ if(!cache[k]){
+  const src=data[k];
+  const bytes=src.startsWith('data:')?Promise.resolve(Uint8Array.from(atob(src.slice(src.indexOf(',')+1)),ch=>ch.charCodeAt(0)).buffer):getResource(src).then(r=>r.arrayBuffer());
+  cache[k]=bytes.then(b=>ctx.decodeAudioData(b)).catch(err=>{delete cache[k];throw err});
+ }
+ return cache[k]
+ }
+const volume=()=>+document.getElementById('volume').value/100;
+ function level(want,transition=.055){
+  if(!ctx)return;
+  const t=ctx.currentTime;bus.gain.cancelScheduledValues(t);bus.gain.setTargetAtTime(want,t,transition)
+ }
+ async function play(){
+  if(!unlock()){toast('当前浏览器无法播放音频');return}
+  if(source||loading||!enabled||hidden)return;
+  loading=true;
+  try {
+   buffer=await decode('music');
+   if(!enabled||hidden)return;
+   source=ctx.createBufferSource();source.buffer=buffer;source.loop=true;source.connect(bus);
+   startAt=ctx.currentTime;source.start(0,offset);level(volume(),.25)
+  }catch{enabled=false;showState();toast('未能播放背景音乐，请在浏览器中重新打开')}
+  finally{loading=false}
+ }
+ function pause(){
+  if(!source)return;
+  offset=(offset+ctx.currentTime-startAt)%buffer.duration;level(0,.035);
+  const prev=source;prev.stop(ctx.currentTime+.18);prev.onended=()=>prev.disconnect();source=null
+ }
+ function effect(k){
+  if(!effects||hidden||!unlock())return;
+  const time=performance.now();
+  if(time-lastFx<50)return;
+  lastFx=time;
+  decode(k).then(buf=>{
+   if(!effects||hidden)return;
+   const one=ctx.createBufferSource(),gain=ctx.createGain();
+   gain.gain.value=k==='turn'?.59:.235;one.buffer=buf;one.connect(gain);gain.connect(ctx.destination);one.start();
+   one.onended=()=>{one.disconnect();gain.disconnect()}
+  }).catch(()=>{effects=false;showState()})
+ }
+ function flip(){
+  effect('turn');
+  if(auto){auto=false;enabled=true;showState()}
+  if(enabled)play()
+ }
+ music.addEventListener('click',()=>{
+  auto=false;enabled=!enabled;showState();if(enabled)play();else pause();
+ });
+ fx.addEventListener('click',()=>{effects=!effects;showState();if(effects)effect('tap')});
+ document.getElementById('volume').addEventListener('input',e=>{if(!enabled&&volume()>0){auto=false;enabled=true;showState();play()}if(source)level(volume())});
+ document.addEventListener('click',e=>{
+  const el=e.target.closest('button,a');
+  if(!el||el.disabled||['fx','go','back','forward'].includes(el.dataset.act))return;
+  effect('tap')
+ },true);
+ document.addEventListener('visibilitychange',()=>{hidden=document.hidden;if(hidden)pause();else if(enabled)play()});
+ window.addEventListener('pagehide',pause);
+ window.addEventListener('pageshow',()=>{if(enabled)play()});
+ showState();
+function tryAutoplay(){if(!auto||!unlock()||!ctx)return;const start=()=>{if(auto&&ctx.state==='running'){auto=false;enabled=true;showState();play()}};if(ctx.state==='running')start();else ctx.resume().then(start).catch(()=>{})}
+document.addEventListener('WeixinJSBridgeReady',tryAutoplay,{once:true});document.addEventListener('pointerdown',tryAutoplay,{once:true});
+document.addEventListener('touchstart',tryAutoplay,{once:true,passive:true});document.addEventListener('keydown',tryAutoplay,{once:true});tryAutoplay();
+
+ return {flip,get state(){return {playing:!!source,enabled,effects,ctx:ctx?.state,time:source?(offset+ctx.currentTime-startAt)%buffer.duration:offset,level:bus?.gain.value}}}
+})();
+
+const segments={
+ // 名称、规格、单位、数量、单价、价格依据、是否为辅材。盆栽单价含基础盆器。
+ A:[
+  ['造型油橄榄','入口主景 · 高约 2.0–2.4 m，含大陶盆','株',1,3680],
+  ['柱形丝柏','壁炉两侧 · 高约 1.8–2.1 m','株',2,780],
+  ['白花络石','柱边攀援 · 藤长约 1.5–2.0 m，含牵引网','组',4,480],
+  ['白色绣球','卡座与柱脚 · 冠幅约 40–50 cm','盆',10,268],
+  ['迷迭香与银叶灌木','窗边花境 · 冠幅约 40–55 cm','盆',12,368,'参照低灌木'],
+  ['蓝紫鼠尾草与白雏菊','石径边缘 · 每组 10 盆','组',5,460],
+  ['细叶观赏草','花境前缘 · 高约 35–50 cm','盆',16,88],
+  ['陶罐组合花','壁炉两侧 · 每组 1 陶罐、3 盆时花','组',4,520],
+  ['浅色景石组合','花境收边 · 每组 3–5 块轻质仿石','组',4,420,'',true],
+  ['花境覆面砾石','浅色砾石 · 仅局部补铺','㎡',12,95,'',true],
+  ['轻质种植模块','花境内槽、基质、托盘及隔离垫','组',8,390,'',true]
+ ],
+ B:[
+  ['橙花鹤望兰','卡座之间 · 高约 1.2–1.6 m，选带花株','盆',9,980],
+  ['散尾葵','绿岛后排与外沿 · 高约 2.2–2.6 m','盆',5,780,'参照大叶绿植'],
+  ['老桩龟背竹','绿岛转角 · 成熟开背株','盆',2,1680,'原表同项'],
+  ['中型龟背竹','卡座背侧 · 高约 0.8–1.1 m','盆',10,580],
+  ['中高巢蕨','绿岛中层 · 冠幅约 60 cm','盆',8,468,'原表同项'],
+  ['波士顿蕨与低蕨','木平台收边 · 冠幅约 35–45 cm','盆',16,128],
+  ['垂吊绿萝与长叶蕨','两侧梁下 · 每组 3 盆，含轻型吊篮','组',8,680],
+  ['林下小花簇','三处卡座与绿岛前缘 · 每组 5 盆时花','组',8,260],
+  ['架空托盘与轻质基质','绿岛底部 · 含防滴水内衬及保护垫','组',8,320,'',true]
+ ]
+};
+const fmt=new Intl.NumberFormat('zh-CN',{minimumFractionDigits:0,maximumFractionDigits:2}),
+ dec=new Intl.NumberFormat('zh-CN',{minimumFractionDigits:2,maximumFractionDigits:2}),
+ num=n=>Number.isInteger(n)?fmt.format(n):dec.format(n),yuan=v=>'¥'+num(v);
+const priceZones=['A','B'], defaults={A:segments.A.map(a=>a.slice(3,5)),B:segments.B.map(a=>a.slice(3,5)),labor:6,rate:4,trip:0};
+const project='once.banyi.garden.v2.'+P.id;
+const originalCode=imgs.qr;
+const isCode=x=>typeof x==='string'&&/^data:image\/(?:png|jpe?g|webp);base64,[A-Za-z0-9+/]+=*$/.test(x);
+try{const savedCode=localStorage.getItem(project+'.code');if(isCode(savedCode))imgs.qr=savedCode}catch{}
+function contactControl(){
+ return '<section class="qrControl"><div><h3>尾页微信二维码</h3><small>可选用自己的二维码原图，保存或另存 HTML 时一并更新。请使用已裁好的方形二维码。</small><div><button type="button" class="link" data-act="pickCode">选择图片</button><button type="button" class="link" data-act="restoreCode">恢复原图</button></div></div><img id="qrPreview" alt="当前微信二维码" src="'+imgs.qr+'"><input hidden type="file" id="codeFile" accept="image/png,image/jpeg,image/webp"></section>'
+}
+function bindContact(){
+ const input=$('#codeFile'),display=$('#qrPreview'),form=$('#pricing');
+ const pending=x=>{form.dataset.pending=x?'yes':'no';$$('button[type=submit],[data-act=saveas],[data-act=restoreCode],[data-act=pickCode]',form).forEach(b=>b.disabled=x)};
+ input.onchange=()=>{
+  const f=input.files[0];if(!f)return;
+  const rd=new FileReader();pending(true);
+  rd.onload=async()=>{
+   try{
+    if(!isCode(rd.result))throw Error();
+    const photo=new Image();photo.src=rd.result;await photo.decode();
+    if(!form.isConnected)return;
+    if(Math.abs(photo.naturalWidth/photo.naturalHeight-1)>.16){alert('请先选用裁好的正方形二维码图片，避免尾页缩得过小。');return}
+    display.src=photo.src;dirty=true;
+   }catch{alert('请使用可打开的 PNG、JPEG 或 WebP 图片。')}finally{pending(false);input.value=''}
+  };rd.onerror=()=>{pending(false);alert('无法读取这张图片，请重新选择。')};rd.readAsDataURL(f)
+ };
+}
+
+function validPrices(q){
+ const valid=(v,max,integer=false)=>Number.isFinite(v)&&v>=0&&v<=max&&(integer?Number.isInteger(v):Math.round(v*100)/100===v);
+ return q&&priceZones.every(z=>Array.isArray(q[z])&&q[z].length===segments[z].length&&q[z].every((row,i)=>Array.isArray(row)&&row.length===2&&valid(row[0],9999,segments[z][i][2]!=='㎡')&&valid(row[1],9999999)))&&valid(q.labor,100)&&valid(q.rate,100)&&valid(q.trip,9999999)
+}
+const orig=validPrices(P.prices)?P.prices:defaults;
+let values=orig,dirty=false;
+try{const saved=JSON.parse(localStorage.getItem(project));if(validPrices(saved))values=saved}catch{}
+const priceSource=(z,i)=>values[z][i][1]!==segments[z][i][4]?'调整单价':segments[z][i][5]||'方案估算';
+const combinedRate=(q=values)=>(Math.round(q.labor*100)+Math.round(q.rate*100))/100;
+function total(q=values){
+ let sum=0,r={};
+ for(const z of priceZones){
+  const lines=q[z].map(([n,p])=>Math.round(Math.round(n*100)*Math.round(p*100)/100));
+  const raw=lines.reduce((a,b)=>a+b,0),supplies=lines.reduce((a,b,i)=>a+(segments[z][i][6]?b:0),0);
+  const charge=v=>{const bp=Math.round(v*100);return Math.floor(raw/10000)*bp+Math.round((raw%10000)*bp/10000)};
+  const labor=charge(q.labor),service=charge(q.rate);
+  r[z]={lines:lines.map(x=>x/100),plants:(raw-supplies)/100,supplies:supplies/100,base:raw/100,labor:labor/100,service:service/100,fee:(labor+service)/100,sub:(raw+labor+service)/100};
+  sum+=raw+labor+service
+ }
+ r.sum=(sum+Math.round(q.trip*100))/100;return r
+}
+const priceExclusions='不含家具、帷幔、壁炉、烤炉、发光字、照明、硬装、吊挂结构及长期养护。税费另议。';
+function quote(z,t){
+ const r=total()[z],references=segments[z].some((s,i)=>s[5]&&s[4]===values[z][i][1]),adjusted=segments[z].some((s,i)=>s[4]!==values[z][i][1]);
+ const trs=segments[z].map(([name,spec,u,,,source,aux],i)=>{
+  const changed=values[z][i][1]!==segments[z][i][4], mark=changed?'†':source?'＊':'';
+  return '<tr'+(aux&&!segments[z][i-1]?.[6]?' class="auxStart"':'')+'><td>'+name+(mark?'<sup title="'+priceSource(z,i)+'">'+mark+'</sup>':'')+'</td><td>'+spec+'</td><td>'+num(values[z][i][0])+' '+u+'</td><td>'+num(values[z][i][1])+'</td><td>'+num(r.lines[i])+'</td></tr>'
+ }).join('');
+ return `<div class="quotePage inner"><div class="quoteHead"><h2>${t.title}</h2><div>绿植造景清单　/　人民币 · 元</div></div>
+ <div class="tablewrap"><table aria-label="露台 ${z} 绿植与造景辅材"><thead><tr><th scope="col">植物与辅材</th><th scope="col">位置及规格</th><th scope="col">数量</th><th scope="col">单价</th><th scope="col">金额</th></tr></thead><tbody>${trs}</tbody></table></div>
+ <div class="qtotals"><div>植物材料<b>${yuan(r.plants)}</b></div><div>造景辅材<b>${yuan(r.supplies)}</b></div><div>人工费 ${values.labor}%<b>${yuan(r.labor)}</b></div><div>服务费 ${values.rate}%<b>${yuan(r.service)}</b></div><div>露台 ${z} 合计<strong>${yuan(r.sub)}</strong></div></div>
+ <small class="notes">${references?'＊参考万植原清单。':''}${adjusted?'† 调整单价。':''}其余单价为方案估算。植物含基础盆器。人工与服务按植物及辅材合计计取，异地服务费另列。</small></div>`
+}
+function summary(){
+ const r=total();
+ return `<div class="totPage inner"><div class="totalIntro"><h2>绿植造景总预算</h2><div class="money">${yuan(r.sum)}</div><p>人民币 · 方案阶段概算</p><div class="sumButtons">${action('csv','导出清单','download')}${action('edit','调整报价','edit')}</div></div>
+ <div class="ledger">${priceZones.map(z=>'<button data-act="go" data-i="'+pages.findIndex(([type,,zone])=>type==='quote'&&zone===z)+'" aria-label="查看露台 '+z+' 报价明细"><div><b>露台 '+z+'　'+copy[z].title+'</b><small>材料 '+yuan(r[z].base)+'　人工 '+yuan(r[z].labor)+'　服务 '+yuan(r[z].service)+'</small></div><strong>'+yuan(r[z].sub)+'</strong></button>').join('')}
+ <div class="trip"><div><b>异地服务费</b><small>${values.trip?'全项目计收一次':'暂按 0 元，待核定'} · 异地运输及团队差旅</small></div><strong>${yuan(values.trip)}</strong></div>
+ <div class="inclusion"><b>计价范围</b><p>以各区植物和辅材合计为基数。人工费 ${values.labor}% 含搬运、栽植和现场布置，服务费 ${values.rate}% 含设计搭配及本地运输。${combinedRate()===10?'两项合计 10%，已计入总价。':'调整后两项合计 '+combinedRate()+'%。'}</p><p>${priceExclusions}品种与数量以现场复尺和选苗为准。</p></div></div></div>`
+}
+function field(path,value,name,step,max){
+ return '<input aria-label="'+name+'" name="'+path+'" type="number" autocomplete="off" min="0" max="'+max+'" step="'+step+'" inputmode="'+(step===1?'numeric':'decimal')+'" required value="'+value+'">'
+}
+function editPrices(){
+ dirty=false;
+ const blocks=priceZones.map(z=>'<section><h3>露台 '+z+'　'+copy[z].title+'<strong id="sub'+z+'"></strong></h3><div class="editRow rowHead"><span>项目 / 单位</span><span>数量</span><span>单价（元）</span><span>金额（元）</span></div>'+segments[z].map(([name,spec,u,,,s,aux],i)=>'<div class="editRow"><div>'+name+'<small>'+u+' · '+(aux?'辅材':s||'植物')+'</small></div>'+field(z+i+'0',values[z][i][0],z+' '+name+'数量',u==='㎡'?0.01:1,9999)+field(z+i+'1',values[z][i][1],z+' '+name+'单价',0.01,9999999)+'<output id="cost'+z+i+'"></output></div>').join('')+'<small id="calc'+z+'" class="calcLine"></small></section>').join('');
+ show('editor',xbutton()+'<h2 id="dialogTitle">调整造景报价</h2><p>保存后，当前浏览器会记住报价。转发方案时，请另存含新报价的 HTML。</p><form id="pricing"><div class="charges"><label>人工费率（%）'+field('labor',values.labor,'人工费率',.01,100)+'</label><label>服务费率（%）'+field('rate',values.rate,'服务费率',.01,100)+'</label><label>异地服务费（元）'+field('trip',values.trip,'异地服务费',.01,9999999)+'</label></div><small class="priceHint">两区使用相同费率，均以植物及辅材小计为基数。原清单的 10% 暂拆为人工 6% 与服务 4%。异地服务费全项目只收一次。</small>'+blocks+contactControl()+'<div class="formFooter"><div><small>含人工、服务及异地费</small><strong aria-live="polite" id="grand"></strong></div><div class="submit"><button type="button" data-act="reset">重置</button><button type="button" data-act="saveas">另存 HTML</button><button type="submit" class="primary">保存报价</button></div></div></form>');
+ bindContact();const form=$('#pricing');form.addEventListener('input',ev=>{if(ev.target.type==='file')return;dirty=true;preview()});form.addEventListener('submit',e=>{e.preventDefault();updatePrices(false)});preview()
+}
+function readPrices(){
+ const f=$('#pricing').elements,get=k=>f.namedItem(k).valueAsNumber,q={labor:get('labor'),rate:get('rate'),trip:get('trip')};
+ for(const z of priceZones)q[z]=segments[z].map((row,i)=>[get(z+i+'0'),get(z+i+'1')]);
+ return q
+}
+function preview(){
+ const q=readPrices(),r=total(q),valid=$('#pricing').matches(':valid')&&validPrices(q);
+ for(const z of priceZones){
+  $('#sub'+z).textContent=valid?yuan(r[z].sub):'待填写';
+  r[z].lines.forEach((cost,i)=>$('#cost'+z+i).textContent=Number.isFinite(cost)&&cost>=0?num(cost):'–');
+  $('#calc'+z).textContent=valid?'植物 '+yuan(r[z].plants)+'　辅材 '+yuan(r[z].supplies)+'　人工 '+yuan(r[z].labor)+'　服务 '+yuan(r[z].service):''
+ }
+ $('#grand').textContent=valid?yuan(r.sum):'请核对输入'
+}
+function dismiss(){if(dirty&&!confirm('放弃还没保存的报价改动？'))return;dirty=false;modal.close()}
+function download(name,data,type){
+ const url=URL.createObjectURL(new Blob([data],{type:type+';charset=utf-8'})),a=document.createElement('a');a.href=url;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),45000)
+}
+async function inlineResource(path){
+ if(path.startsWith('data:'))return path;
+ const response=await getResource(path),bytes=await response.arrayBuffer();
+ const type=path.endsWith('.mp3')?'audio/mpeg':path.endsWith('.wav')?'audio/wav':path.endsWith('.png')?'image/png':'image/webp';
+ if(!bytes.byteLength||/text\/html/i.test(response.headers.get('Content-Type')||''))throw Error('Asset missing');
+ const file=new Blob([bytes],{type});
+ return new Promise((resolve,reject)=>{
+  const r=new FileReader();r.onload=()=>resolve(r.result);r.onerror=reject;r.readAsDataURL(file)
+ })
+}
+async function saveHtml(){
+ const pics={...imgs},sounds=JSON.parse($('#soundFiles').textContent),seed=JSON.stringify({id:Date.now(),prices:values});
+ const existing=$('#sceneLib');
+ let head=document.head.cloneNode(true);head.querySelectorAll('script[src]').forEach(s=>s.remove());
+ let js=existing?.textContent;
+ if(!existing){
+  const list=[...Object.keys(pics).map(k=>[pics,k]),...Object.keys(sounds).map(k=>[sounds,k])];
+  const cover={image:plantFile};list.push([cover,'image']);
+  await Promise.all(Array.from({length:4},async()=>{
+   while(list.length){const [obj,k]=list.shift();obj[k]=await inlineResource(obj[k])}
+  }));
+  head.querySelector('style').textContent=head.querySelector('style').textContent.replace(plantFile,cover.image);
+  js=await (await getResource(modelFile)).text();
+  if(!js.includes('window.createGarden'))throw Error('No 3D code')
+ }
+ const json=(id,t)=>'<script type="application/json" id="'+id+'">'+t+'<\/script>';
+ const doc=['<!doctype html><html lang="zh-CN">',head.outerHTML,'<body><div id="app"></div>',json('seed',seed),json('soundFiles',JSON.stringify(sounds)),json('imgs',JSON.stringify(pics)),'<script id="sceneLib">',js,'<\/script>',$('#appMain').outerHTML,'</body></html>'];
+ const url=URL.createObjectURL(new Blob(doc,{type:'text/html;charset=utf-8'}));
+ const a=document.createElement('a');a.href=url;a.download='ONCE万植×半意空间-绿植造景方案-更新报价.html';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),60000)
+}
+
+async function updatePrices(asFile){
+ if($('#pricing').dataset.pending==='yes'||!$('#pricing').reportValidity())return;
+ const fresh=readPrices();if(!validPrices(fresh)){alert('请核对输入，金额和费率最多保留两位小数。');return}
+ values=fresh;imgs.qr=$('#qrPreview').getAttribute('src');dirty=false;let ok=true;try{if(imgs.qr===originalCode)localStorage.removeItem(project+'.code');else localStorage.setItem(project+'.code',imgs.qr)}catch{if(imgs.qr!==originalCode)ok=false}try{localStorage.setItem(project,JSON.stringify(values))}catch{ok=false}
+ if(asFile){
+ const btn=$('[data-act=saveas]'),form=$('#pricing');
+ form.inert=true;btn.textContent='正在打包…';
+ try{await saveHtml()}catch{if(form.isConnected)alert('部分资源未能下载，请检查网络后重新另存 HTML。');return}
+ finally{form.inert=false;btn.textContent='另存 HTML'}
+ if(!form.isConnected||!modal.open)return;
+ }
+ modal.close();setPage(slide,true);
+ toast(asFile?'已生成含当前报价的 HTML':ok?'已保存，分区与总价已同步':'仅本次有效，请另存 HTML 保留修改')
+}
+function csv(){
+ const r=total(),list=[['区域','项目','位置及规格','单位','数量','单价（元）','金额（元）','单价依据','类别']];
+ for(const z of priceZones){
+  const area='露台 '+z;
+  segments[z].forEach(([n,s,u,,,source,aux],i)=>list.push([area,n,s,u,...values[z][i],r[z].lines[i],priceSource(z,i),aux?'造景辅材':'植物材料']));
+  list.push([area,'植物材料小计','含基础盆器','','','',r[z].plants],[area,'造景辅材小计','','','','',r[z].supplies],[area,'材料合计','植物及辅材','','','',r[z].base],
+   [area,'人工费','搬运、栽植和现场布置','材料合计',values.labor+'%',r[z].base,r[z].labor,'材料合计 × 人工费率','人工'],
+   [area,'服务费','设计搭配及本地运输','材料合计',values.rate+'%',r[z].base,r[z].service,'材料合计 × 服务费率','服务'],
+   [area,'分区合计','材料、人工及服务','','','',r[z].sub])
+ }
+ list.push(['项目','异地服务费',(values.trip?'全项目一次计收':'待核定')+' · 异地运输及团队差旅','项',1,values.trip,values.trip],['项目','总计','两区合计及一次异地服务费','','','',r.sum],
+  ['备注','计价说明','人工和服务以各区植物及辅材合计为基数，两项合计 '+combinedRate()+'%。'],
+  ['备注','报价范围',priceExclusions+'品种与数量以现场复尺和选苗为准。']);
+ download('半意空间-万植造景报价.csv','\uFEFF'+list.map(row=>Array.from({length:9},(_,i)=>'"'+String(row[i]??'').replaceAll('"','""')+'"').join(',')).join('\r\n'),'text/csv')
+}
+function handleQuote(act,b){
+ if(act==='pickCode')$('#codeFile').click();if(act==='restoreCode'){$('#qrPreview').src=originalCode;dirty=true}
+ if(act==='edit')editPrices();if(act==='saveas')updatePrices(true);
+ if(act==='reset'&&confirm('将所有数字恢复到此文件最初的报价？保存后才会生效。')){let f=$('#pricing').elements;for(const name of ['labor','rate','trip'])f.namedItem(name).value=orig[name];for(let z of priceZones)orig[z].forEach((pair,i)=>pair.forEach((v,j)=>f.namedItem(z+i+j).value=v));dirty=true;preview()}
+ if(act==='csv')csv()
+}
+window.addEventListener('beforeunload',e=>{if(dirty){e.preventDefault();e.returnValue=true}});
+setPage(readHash(),true);
+</script></body></html>
