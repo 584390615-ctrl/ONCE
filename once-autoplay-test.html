@@ -679,8 +679,8 @@ const volume=()=>+document.getElementById('volume').value/100;
  window.addEventListener('pageshow',()=>{if(enabled)play()});
  showState();
 function tryAutoplay(){if(!auto||!unlock()||!ctx)return;const start=()=>{if(auto&&ctx.state==='running'){auto=false;enabled=true;showState();play()}};if(ctx.state==='running')start();else ctx.resume().then(start).catch(()=>{})}
-document.addEventListener('WeixinJSBridgeReady',tryAutoplay,{once:true});document.addEventListener('pointerdown',tryAutoplay,{once:true});
-document.addEventListener('touchstart',tryAutoplay,{once:true,passive:true});document.addEventListener('keydown',tryAutoplay,{once:true});tryAutoplay();
+document.addEventListener('WeixinJSBridgeReady',tryAutoplay,{once:true});
+tryAutoplay();
 
  return {flip,get state(){return {playing:!!source,enabled,effects,ctx:ctx?.state,time:source?(offset+ctx.currentTime-startAt)%buffer.duration:offset,level:bus?.gain.value}}}
 })();
