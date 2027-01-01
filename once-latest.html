@@ -131,7 +131,7 @@ dialog{border-radius:21px}.menu{padding:25px 5vw}.chapters{grid-template-columns
 :root{
  --paper:#0b1f18;--dark:#091d16;--ink:#f7f8f3;--fg:#fff;--dim:#c4d3c9;--soft:#0c211a;--rule:rgb(229 248 231 / .22);
  --sans:-apple-system,BlinkMacSystemFont,"SF Pro Display","Helvetica Neue","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;--roman:var(--sans);
- --leaf:url("./once-banyi-1b260ff3/images/cover.webp");--shade:linear-gradient(108deg,rgba(6,26,18,.93),rgba(8,31,23,.75) 55%,rgba(8,27,20,.80));
+ --leaf:url("./once-wuhan-garden-v4/images/cover.webp");--shade:linear-gradient(108deg,rgba(6,26,18,.93),rgba(8,31,23,.75) 55%,rgba(8,27,20,.80));
 }
 body{color-scheme:dark;background:#0c211a}
 .page,.page.p-mood,.page.p-sum{background-color:var(--paper);background-image:var(--shade),var(--leaf);background-position:50% 50%;background-repeat:no-repeat;background-size:cover;color:var(--ink)}
@@ -242,44 +242,58 @@ dialog.storeMap{width:min(690px,94vw);background:#10271f;color:var(--ink);paddin
 @media(max-width:383px){header #chapter{display:none}}
 @media(max-width:318px){.headerTools{gap:3px}.headerTools .glass button{min-width:33px}.z-A .switch button{min-width:38px;padding-inline:6px}}
 
+.totPage .breakdown{padding:1.6vh 0;border-bottom:1px solid var(--rule)}
+.breakdown>div{display:flex;justify-content:space-between;gap:.7em;font-size:.97em;line-height:1.95;color:var(--dim)}
+.totPage .ledger button,.totPage .trip{padding:1.7vh 0}
+.totPage .inclusion{margin-top:2vh}
+.totPage .trip small{display:block}
+.quotePage .qtotals{border-top:1px solid var(--rule);border-bottom:0;padding:1.15vh 0 .7vh}
+@media(max-height:700px){.totPage .breakdown{padding:.8vh 0}.breakdown>div{line-height:1.65}.totPage .ledger button,.totPage .trip{padding:1vh 0}.totPage .inclusion{margin-top:1vh}}
+@media(max-aspect-ratio:1/1){
+ .totPage .breakdown{padding:.85vh 0}.breakdown>div{line-height:1.72}
+ .totPage .ledger button,.totPage .trip{padding:1.12vh 0}
+ .totPage .inclusion p{line-height:1.54;font-size:13px}
+}
+.z-A .midphoto img{object-position:50% 70%}.z-A .moodpic img{object-position:50% 54%}
+
 .page.p-cover{background-image:none}</style></head><body><div id="app"></div>
-<script type="application/json" id="seed">{"id":"banyiNaturalV2"}</script>
-<script type="application/json" id="soundFiles">{"music":"./once-banyi-1b260ff3/audio/music.mp3","turn":"./once-banyi-1b260ff3/audio/turn.wav","tap":"./once-banyi-1b260ff3/audio/tap.wav"}</script>
-<script type="application/json" id="imgs">{"ACAD":"./once-banyi-1b260ff3/images/ACAD.png","Aday":"./once-banyi-1b260ff3/images/Aday.webp","Afire":"./once-banyi-1b260ff3/images/Afire.webp","Amacro":"./once-banyi-1b260ff3/images/Amacro.webp","Amood":"./once-banyi-1b260ff3/images/Amood.webp","Anight":"./once-banyi-1b260ff3/images/Anight.webp","Aplan":"./once-banyi-1b260ff3/images/Aplan.webp","Aseat":"./once-banyi-1b260ff3/images/Aseat.webp","Asite":"./once-banyi-1b260ff3/images/Asite.webp","Astructure":"./once-banyi-1b260ff3/images/Astructure.webp","BCAD":"./once-banyi-1b260ff3/images/BCAD.png","Bbrand":"./once-banyi-1b260ff3/images/Bbrand.webp","Bday":"./once-banyi-1b260ff3/images/Bday.webp","Bmacro":"./once-banyi-1b260ff3/images/Bmacro.webp","Bmood":"./once-banyi-1b260ff3/images/Bmood.webp","Bnight":"./once-banyi-1b260ff3/images/Bnight.webp","Bplan":"./once-banyi-1b260ff3/images/Bplan.webp","Bseat":"./once-banyi-1b260ff3/images/Bseat.webp","Bsite":"./once-banyi-1b260ff3/images/Bsite.webp","Bstructure":"./once-banyi-1b260ff3/images/Bstructure.webp","Bwindow":"./once-banyi-1b260ff3/images/Bwindow.webp","care":"./once-banyi-1b260ff3/images/care.webp","hero":"./once-banyi-1b260ff3/images/hero.webp","idea":"./once-banyi-1b260ff3/images/idea.webp","modelA":"./once-banyi-1b260ff3/images/modelA.webp","modelAelm":"./once-banyi-1b260ff3/images/modelAelm.webp","modelApillar":"./once-banyi-1b260ff3/images/modelApillar.webp","modelAreverse":"./once-banyi-1b260ff3/images/modelAreverse.webp","modelAtop":"./once-banyi-1b260ff3/images/modelAtop.webp","modelB":"./once-banyi-1b260ff3/images/modelB.webp","modelBreverse":"./once-banyi-1b260ff3/images/modelBreverse.webp","modelBtop":"./once-banyi-1b260ff3/images/modelBtop.webp","once":"./once-banyi-1b260ff3/images/once.png","qr":"./once-banyi-1b260ff3/images/qr.png","service":"./once-banyi-1b260ff3/images/service.webp"}</script>
-<script id="appMain">const dimensions={"ACAD":[1644,1116],"Aday":[1448,1086],"Afire":[1122,1402],"Amacro":[1122,1402],"Amood":[1122,1402],"Anight":[1448,1086],"Aplan":[2230,1997],"Aseat":[1448,1086],"Asite":[1448,1086],"Astructure":[1448,1086],"BCAD":[1578,1266],"Bbrand":[1448,1086],"Bday":[1448,1086],"Bmacro":[1122,1402],"Bmood":[1122,1402],"Bnight":[1448,1086],"Bplan":[2230,1618],"Bseat":[1448,1086],"Bsite":[1447,1087],"Bstructure":[1448,1086],"Bwindow":[1122,1402],"care":[1672,941],"cover":[1672,941],"hero":[1672,941],"idea":[1122,1402],"modelA":[1720,1290],"modelAelm":[1400,1050],"modelApillar":[1400,1050],"modelAreverse":[1400,1050],"modelAtop":[1400,1050],"modelB":[1720,1290],"modelBreverse":[1400,1050],"modelBtop":[1400,1050],"once":[480,84],"qr":[1350,1350],"service":[1122,1402]};
+<script type="application/json" id="seed">{"id":"banyiWuhanV4"}</script>
+<script type="application/json" id="soundFiles">{"music":"./once-wuhan-garden-v4/audio/music.mp3","turn":"./once-wuhan-garden-v4/audio/turn.wav","tap":"./once-wuhan-garden-v4/audio/tap.wav"}</script>
+<script type="application/json" id="imgs">{"ACAD":"./once-wuhan-garden-v4/images/ACAD.png","Aday":"./once-wuhan-garden-v4/images/Aday.webp","Afire":"./once-wuhan-garden-v4/images/Afire.webp","Amacro":"./once-wuhan-garden-v4/images/Amacro.webp","Amood":"./once-wuhan-garden-v4/images/Amood.webp","Anight":"./once-wuhan-garden-v4/images/Anight.webp","Aplan":"./once-wuhan-garden-v4/images/Aplan.webp","Aseat":"./once-wuhan-garden-v4/images/Aseat.webp","Asite":"./once-wuhan-garden-v4/images/Asite.webp","Astructure":"./once-wuhan-garden-v4/images/Astructure.webp","BCAD":"./once-wuhan-garden-v4/images/BCAD.png","Bbrand":"./once-wuhan-garden-v4/images/Bbrand.webp","Bday":"./once-wuhan-garden-v4/images/Bday.webp","Bmacro":"./once-wuhan-garden-v4/images/Bmacro.webp","Bmood":"./once-wuhan-garden-v4/images/Bmood.webp","Bnight":"./once-wuhan-garden-v4/images/Bnight.webp","Bplan":"./once-wuhan-garden-v4/images/Bplan.webp","Bseat":"./once-wuhan-garden-v4/images/Bseat.webp","Bsite":"./once-wuhan-garden-v4/images/Bsite.webp","Bstructure":"./once-wuhan-garden-v4/images/Bstructure.webp","Bwindow":"./once-wuhan-garden-v4/images/Bwindow.webp","care":"./once-wuhan-garden-v4/images/care.webp","hero":"./once-wuhan-garden-v4/images/hero.webp","idea":"./once-wuhan-garden-v4/images/idea.webp","modelA":"./once-wuhan-garden-v4/images/modelA.webp","modelAelm":"./once-wuhan-garden-v4/images/modelAelm.webp","modelApillar":"./once-wuhan-garden-v4/images/modelApillar.webp","modelAreverse":"./once-wuhan-garden-v4/images/modelAreverse.webp","modelAtop":"./once-wuhan-garden-v4/images/modelAtop.webp","modelB":"./once-wuhan-garden-v4/images/modelB.webp","modelBreverse":"./once-wuhan-garden-v4/images/modelBreverse.webp","modelBtop":"./once-wuhan-garden-v4/images/modelBtop.webp","once":"./once-wuhan-garden-v4/images/once.png","qr":"./once-wuhan-garden-v4/images/qr.png","service":"./once-wuhan-garden-v4/images/service.webp"}</script>
+<script id="appMain">const dimensions={"ACAD":[1644,1116],"Aday":[1448,1086],"Afire":[1448,1086],"Amacro":[1122,1402],"Amood":[1122,1402],"Anight":[1448,1086],"Aplan":[2230,1997],"Aseat":[1122,1402],"Asite":[1448,1086],"Astructure":[1448,1086],"BCAD":[1578,1266],"Bbrand":[1448,1086],"Bday":[1448,1086],"Bmacro":[1122,1402],"Bmood":[1122,1402],"Bnight":[1448,1086],"Bplan":[2230,1618],"Bseat":[1448,1086],"Bsite":[1447,1087],"Bstructure":[1448,1086],"Bwindow":[1122,1402],"care":[1672,941],"cover":[1672,941],"hero":[1672,941],"idea":[1122,1402],"modelA":[1720,1290],"modelAelm":[1400,1050],"modelApillar":[1400,1050],"modelAreverse":[1400,1050],"modelAtop":[1400,1050],"modelB":[1720,1290],"modelBreverse":[1400,1050],"modelBtop":[1400,1050],"once":[480,84],"qr":[1350,1350],"service":[1122,1402]};
 const pages=[
  ['cover','封面'],['agenda','方案目录'],['idea','整体空间设计理念'],
  ['mood','南法咖啡花园','A'],['site','现场勘测','A'],['plan','平面布局','A'],['model','立体模型','A'],['day','日景全貌','A'],['close','伞下与柱边','A'],['hearth','炉边花境','A'],['story','改造推演','A'],
- ['mood','热带雨林客厅','B'],['site','现场勘测','B'],['plan','平面布局','B'],['model','立体模型','B'],['story','改造推演','B'],['close','林间会客','B'],['brand','花与灯光','B'],
+ ['mood','热带雨林','B'],['site','现场勘测','B'],['plan','平面布局','B'],['model','立体模型','B'],['story','改造推演','B'],['close','林间会客','B'],['brand','花与灯光','B'],
  ['care','实施与养护'],['service','从进场到交付'],
- ['quote','南法咖啡花园','A'],['quote','热带雨林客厅','B'],['sum','整体报价'],['end','万植长沙店']
+ ['quote','南法咖啡花园','A'],['quote','热带雨林','B'],['sum','整体报价'],['end','万植长沙店']
 ];
 const groups=[['整体空间设计理念',0,3],['露台 A 改造方案',3,11],['露台 B 改造方案',11,18],['实施与养护',18,20],['整体报价',20,24]];
 const copy={
  A:{
   title:'南法咖啡花园',place:'咖啡厅门前',
-  lead:'从吧台走出来，橄榄树的银叶先接住阳光。风吹过亚麻帷幔，光斑从藤编椅背移到老榆木的纹理上。',
-  intro:'沿着原有石径，把南法庄园的长廊缩成几段小花园。花格和香草隔开相邻的座位，客人端着咖啡，可以选一处有阳光的位置，也可以坐进伞下的阴影。',
+  lead:'橄榄树的银叶接住阳光，花格把石径旁的座席分成几处小花园。平日，客人可以在白伞下喝咖啡，或在柱边坐下来聊一会儿。',
+  intro:'办时尚沙龙时，把藤椅转向伞下的分享席。新品发布会可沿石径安排试坐，让客人在自然光下看清面料和木纹。经物业许可并确认消防、排烟条件后，傍晚还可在烤炉旁办小型烧烤聚会。',
   colors:['#f6f0df','#d7c4a6','#ad8050','#758061','#aa9bb8'],palette:'亚麻白　石灰岩　榆木棕　橄榄绿　鼠尾草紫',
   headline:'让石径留在原处',view:'从咖啡厅望向临栏一侧',
   survey:'中央石板伸向玻璃栏杆，两侧已有砾石带。临栏一侧视野开阔，角落的方柱占去一部分可用空间。靠窗一侧受斜光照射时，需要留意反光。',
-  strategy:'保留顶棚、铺地和主路。方柱加可拆卸的凹槽柱套，柱边摆两把可移动的藤编单椅。帷幔沿窗分段开合，给门扇及清洁留出空间。',
+  strategy:'保留顶棚、铺地和主路。方柱加可拆卸的凹槽柱套，柱边两把藤椅斜向小圆几。帷幔沿窗分段开合，给门扇及清洁留出空间。',
   layout:'一条石径，四处停留',
-  keys:[['四人洽谈席','两张双人沙发相向，长圆茶几居中。'],['伞下半圆席','白色花边伞下，半圆座配一张小圆几。'],['罗马柱旁双椅','柱旁两把藤编单椅略向内转，隔花相望。'],['柴薪壁炉','炉口叠放劈柴，万植字标立在右侧花境中。'],['窗边老榆木桌','两把户外藤编椅相向，配法式老榆木长方桌。'],['拱顶小烤炉','备餐台靠外角布置，和主路错开。']],
+  keys:[['四人洽谈席','两张双人沙发相向，长圆茶几居中。'],['伞下半圆席','半圆沙发围着石几，背后花格隔开柱边座席。'],['罗马柱旁双椅','两把藤椅斜向相对，共用直径约 58 厘米的小圆几。'],['柴薪壁炉','炉口叠放劈柴，万植字标立在右侧花境中。'],['窗边老榆木桌','两把户外藤编椅相向，配法式老榆木长方桌。'],['拱顶小烤炉','备餐台靠外角，用花格与窗边桌席隔开。']],
   dim:'横向 9,000 ＋ 1,550　纵向 1,250 ＋ 8,100',
   mass:'从伞下到窗边',
-  modelText:'沿栏杆依次是四人洽谈席、伞下半圆沙发和柱边两把藤椅。石径另一侧，两把户外藤椅隔着老榆木桌相对而坐。',
+  modelText:'沿栏杆走过四人席，白伞下只有一组半圆沙发。越过花格，两把藤椅朝小圆几内转。石径对面，另一扇花格把老榆木桌与烤炉隔开。',
   layers:[['高处','原柱外包凹槽柱套，帷幔沿梁起伏'],['视线','花格与白花络石隔开相邻座席'],['脚边','低矮香草和浅色景石收住砾石边缘']],
   day:'咖啡厅外的午后',dayDesc:'从伞下的半圆沙发到柱边的藤椅，花境沿石径渐次升高，在壁炉两侧收拢。',
   detailTitle:'白伞下，留一席花影',
-  detail:'半圆沙发顺着白伞的轮廓展开。隔着一段花格，罗马柱旁的两把藤椅可以转向同伴，也可以朝外看风景。',
+  detail:'半圆沙发沿白伞的弧线展开。花格隔开两组座席，仍能透过格栅看见绣球。罗马柱旁，两把藤椅斜向相对，伸手就能把咖啡放在中间的小圆几上。',
   macro:'一杯咖啡和一枝花，刚好放在手边。石面的孔隙、亚麻的织纹，在斜光下格外清楚。',
-  frames:['看原柱、砾石与中央石径的位置。','伞下留半圆沙发，柱边摆两把藤椅。','老榆木桌迎着窗外的光，藤编椅背投下细碎的影子。','暖光掠过柱身，壁炉边的丝柏留下细长的影子。']
+  frames:['看原柱、砾石与中央石径的位置。','花格隔开伞下半圆席和柱边双椅，窗边再设一扇。','老榆木桌迎着窗外的光，藤编椅背投下细碎的影子。','暖光掠过柱身，壁炉边的丝柏留下细长的影子。']
  },
  B:{
-  title:'热带雨林客厅',place:'展厅木平台',
+  title:'热带雨林',place:'展厅木平台',
   lead:'推开玻璃门，先看见一丛深绿的叶子。绕过去，才发现树荫里还有另一组沙发。',
-  intro:'让防腐木地板从门口一直延伸到三处座席。散尾葵在中间撑起树冠，蕨叶从梁下垂落。只在少数叶隙里露出天堂鸟的橙色，和窗边的陶土色软椅呼应。',
+  intro:'散尾葵和垂蕨在木平台上围出三组座位。窗边适合设计师与客人对看色样，植岛旁可以办小型家居品鉴会。入夜后，点亮球灯，橙色的鹤望兰成了拍照的背景。',
   colors:['#e6dac4','#ab5e39','#db8637','#5c7848','#253e30'],palette:'燕麦白　陶土棕　鹤望兰橙　蕨绿　深叶绿',
   headline:'把木平台留给步行',view:'由平台外侧望向展厅玻璃门',
   survey:'防腐木铺装完整，梁下空间连通。门前到栏杆之间几乎没有遮挡，进门就能看见整个平台。大桌放在中央，容易挤占通道。',
@@ -304,7 +318,7 @@ const shapes={music:'M10 17V5l10-2v12 M10 9l10-2 M10 17a3.5 2.8 0 1 1-7 0 3.5 2.
 return '<svg class="i" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="'+shapes[k]+'"/></svg>'
 }
 const pic=(k,alt='',cls='')=>'<img '+(k==='hero'?'fetchpriority="high" ':'')+'class="'+cls+'" src="'+imgs[k]+'" alt="'+alt+'" draggable="false" width="1200" height="900">',
- logo=()=>'<button type="button" class="logo" data-act="edit" title="编辑造景报价" aria-label="ONCE 万植，编辑造景报价">'+pic('once','ONCE 万植')+'</button>',
+ logo=()=>'<button type="button" class="logo" data-act="edit" title="ONCE 万植" aria-label="ONCE 万植，编辑造景报价">'+pic('once','ONCE 万植')+'</button>',
  tool=(id,ico,name,show=false)=>'<button data-act="'+id+'" title="'+name+'" aria-label="'+name+'">'+icon(ico)+(show?'<span>'+name+'</span>':'')+'</button>',
  action=(id,v,ic='open')=>'<button class="link" data-act="'+id+'">'+icon(ic)+v+'</button>',
  zoom=(k,alt,inside='',cl='')=>'<button class="zoom '+cl+'" data-act="see" data-key="'+k+'" aria-label="放大查看'+alt+'">'+art(k,alt)+inside+'</button>',
@@ -324,7 +338,7 @@ function cover(){return `<div class="hero">${pic('hero','林间光束落在弧�
 function agenda(){return `<div class="index inner"><h2>目录</h2><div class="contents">${groups.map(([s,a,e],i)=>'<button data-act="go" data-i="'+(i===0?2:a)+'"><small>'+pad(i+1)+'</small><span>'+s+'</span>'+icon('next')+'</button>').join('')}</div></div>`}
 function idea(){return `<div class="idea"><div class="prose"><h2>自然主义·与家生长</h2>
 <p>在半意的意式家居展厅，试一把椅子，可以从坐下来喝杯咖啡开始。背靠柔软的皮面，看叶影慢慢掠过扶手，客人更容易想象自己在家读书、待客的样子。</p>
-<p>万植把两处露台连成展厅里的「第四空间」。南法花园留给喝咖啡、拍照和交谈的人，雨林客厅留给想安静片刻的人。植物挡住邻桌的视线，也让选购的节奏慢下来。</p>
+<p>万植把两处露台连成展厅里的「第四空间」。南法花园留给喝咖啡、拍照和交谈的人，热带雨林留给想安静片刻的人。植物挡住邻桌的视线，也让选购的节奏慢下来。</p>
 <div class="offer"><b>万植服务</b><span>规划动线与座席、选配植物、现场造景及养护交接</span></div></div>${zoom('idea','光影下的意式单椅与石质边几')}</div>`}
 function mood(z,t){return `<div class="mood inner"><div class="brief"><div class="location">露台 ${z}　 /　${t.place}</div><h2>${t.title}</h2><p>${t.lead}</p><p>${t.intro}</p><div class="palette"><div>${t.colors.map(c=>'<b style="background:'+c+'"></b>').join('')}</div>${t.palette}</div></div>
 ${zoom(z+'mood',t.title+'意向','', 'moodpic')}</div>`}
@@ -465,7 +479,7 @@ function setPage(i,instant=false){
  if(kind==='model')attachGarden(page,z);
  if(kind==='story')film=activateFilm(page,z);
 }
-const assetRoot='./once-banyi-1b260ff3/';
+const assetRoot='./once-wuhan-garden-v4/';
 const modelFile=assetRoot+'js/terraces.js';
 const plantFile=assetRoot+'images/cover.webp';
 async function getResource(path){
@@ -501,7 +515,7 @@ function toast(s){let el=$('#toast');el.textContent=s;el.classList.add('visible'
 function show(kind,html){film?.stop();modal.className=kind;modal.innerHTML=html;if(!modal.open)modal.showModal();modal.scrollTop=0}
 const xbutton=()=>'<div class="x glass">'+tool('close','close','关闭')+'</div>';
 function menu(){
- show('menu',xbutton()+'<h2 id="dialogTitle">方案目录</h2><div class="chapters">'+groups.map(([title,l,r])=>'<div><h3>'+title+'</h3>'+pages.slice(l,r).map((p,i)=>'<button data-act="go" data-i="'+(l+i)+'" '+(l+i===slide?'aria-current="page"':'')+'><small>'+pad(l+i+1)+'</small>'+p[1]+'</button>').join('')+'</div>').join('')+'</div><div class="menuBottom"><small>方向键或左右轻扫翻页　·　按 Esc 关闭弹窗</small>'+action('edit','编辑造景报价','edit')+'</div>')
+ show('menu',xbutton()+'<h2 id="dialogTitle">方案目录</h2><div class="chapters">'+groups.map(([title,l,r])=>'<div><h3>'+title+'</h3>'+pages.slice(l,r).map((p,i)=>'<button data-act="go" data-i="'+(l+i)+'" '+(l+i===slide?'aria-current="page"':'')+'><small>'+pad(l+i+1)+'</small>'+p[1]+'</button>').join('')+'</div>').join('')+'</div><div class="menuBottom"><small>方向键或左右轻扫翻页　·　按 Esc 关闭弹窗</small>' + '</div>')
 }
 function enlarge(k,desc){
  lightbox=1;
@@ -711,8 +725,8 @@ const segments={
 const fmt=new Intl.NumberFormat('zh-CN',{minimumFractionDigits:0,maximumFractionDigits:2}),
  dec=new Intl.NumberFormat('zh-CN',{minimumFractionDigits:2,maximumFractionDigits:2}),
  num=n=>Number.isInteger(n)?fmt.format(n):dec.format(n),yuan=v=>'¥'+num(v);
-const priceZones=['A','B'], defaults={A:segments.A.map(a=>a.slice(3,5)),B:segments.B.map(a=>a.slice(3,5)),labor:6,rate:4,trip:0};
-const project='once.banyi.garden.v2.'+P.id;
+const priceZones=['A','B'], defaults={A:segments.A.map(a=>a.slice(3,5)),B:segments.B.map(a=>a.slice(3,5)),labor:10,rate:5,trip:4800};
+const project='once.banyi.garden.wuhan.'+P.id;
 const originalCode=imgs.qr;
 const isCode=x=>typeof x==='string'&&/^data:image\/(?:png|jpe?g|webp);base64,[A-Za-z0-9+/]+=*$/.test(x);
 try{const savedCode=localStorage.getItem(project+'.code');if(isCode(savedCode))imgs.qr=savedCode}catch{}
@@ -766,16 +780,18 @@ function quote(z,t){
   return '<tr'+(aux&&!segments[z][i-1]?.[6]?' class="auxStart"':'')+'><td>'+name+(mark?'<sup title="'+priceSource(z,i)+'">'+mark+'</sup>':'')+'</td><td>'+spec+'</td><td>'+num(values[z][i][0])+' '+u+'</td><td>'+num(values[z][i][1])+'</td><td>'+num(r.lines[i])+'</td></tr>'
  }).join('');
  return `<div class="quotePage inner"><div class="quoteHead"><h2>${t.title}</h2><div>绿植造景清单　/　人民币 · 元</div></div>
+ <div class="qtotals"><div>植物材料<b>${yuan(r.plants)}</b></div><div>造景辅材<b>${yuan(r.supplies)}</b></div><div>布置人工费 ${values.labor}%<b>${yuan(r.labor)}</b></div><div>设计服务费 ${values.rate}%<b>${yuan(r.service)}</b></div><div>露台 ${z} 合计<strong>${yuan(r.sub)}</strong></div></div>
  <div class="tablewrap"><table aria-label="露台 ${z} 绿植与造景辅材"><thead><tr><th scope="col">植物与辅材</th><th scope="col">位置及规格</th><th scope="col">数量</th><th scope="col">单价</th><th scope="col">金额</th></tr></thead><tbody>${trs}</tbody></table></div>
- <div class="qtotals"><div>植物材料<b>${yuan(r.plants)}</b></div><div>造景辅材<b>${yuan(r.supplies)}</b></div><div>人工费 ${values.labor}%<b>${yuan(r.labor)}</b></div><div>服务费 ${values.rate}%<b>${yuan(r.service)}</b></div><div>露台 ${z} 合计<strong>${yuan(r.sub)}</strong></div></div>
- <small class="notes">${references?'＊参考万植原清单。':''}${adjusted?'† 调整单价。':''}其余单价为方案估算。植物含基础盆器。人工与服务按植物及辅材合计计取，异地服务费另列。</small></div>`
+ <small class="notes">${references?'＊参考万植原清单。':''}${adjusted?'† 调整单价。':''}其余单价为方案估算。植物含基础盆器。人工与设计均按材料合计 ${yuan(r.base)} 计取，共 ${combinedRate()}%。武汉异地费另列。</small></div>`
 }
+const charges=r=>[['植物材料','plants'],['造景辅材','supplies'],['布置人工费 · '+values.labor+'%','labor'],['设计服务费 · '+values.rate+'%','service']].map(([name,k])=>[name,(Math.round(r.A[k]*100)+Math.round(r.B[k]*100))/100]);
 function summary(){
  const r=total();
- return `<div class="totPage inner"><div class="totalIntro"><h2>绿植造景总预算</h2><div class="money">${yuan(r.sum)}</div><p>人民币 · 方案阶段概算</p><div class="sumButtons">${action('csv','导出清单','download')}${action('edit','调整报价','edit')}</div></div>
- <div class="ledger">${priceZones.map(z=>'<button data-act="go" data-i="'+pages.findIndex(([type,,zone])=>type==='quote'&&zone===z)+'" aria-label="查看露台 '+z+' 报价明细"><div><b>露台 '+z+'　'+copy[z].title+'</b><small>材料 '+yuan(r[z].base)+'　人工 '+yuan(r[z].labor)+'　服务 '+yuan(r[z].service)+'</small></div><strong>'+yuan(r[z].sub)+'</strong></button>').join('')}
- <div class="trip"><div><b>异地服务费</b><small>${values.trip?'全项目计收一次':'暂按 0 元，待核定'} · 异地运输及团队差旅</small></div><strong>${yuan(values.trip)}</strong></div>
- <div class="inclusion"><b>计价范围</b><p>以各区植物和辅材合计为基数。人工费 ${values.labor}% 含搬运、栽植和现场布置，服务费 ${values.rate}% 含设计搭配及本地运输。${combinedRate()===10?'两项合计 10%，已计入总价。':'调整后两项合计 '+combinedRate()+'%。'}</p><p>${priceExclusions}品种与数量以现场复尺和选苗为准。</p></div></div></div>`
+ return `<div class="totPage inner"><div class="totalIntro"><h2>绿植造景总预算</h2><div class="money">${yuan(r.sum)}</div><p>半意空间　/　武汉　·　人民币</p><div class="sumButtons">${action('csv','导出清单','download')}</div></div>
+ <div class="ledger">${priceZones.map(z=>'<button data-act="go" data-i="'+pages.findIndex(([type,,zone])=>type==='quote'&&zone===z)+'" aria-label="查看露台 '+z+' 报价明细"><b>露台 '+z+'　'+copy[z].title+'</b><strong>'+yuan(r[z].sub)+'</strong></button>').join('')}
+ <div class="breakdown">${charges(r).map(([n,v])=>'<div><span>'+n+'</span><span>'+yuan(v)+'</span></div>').join('')}</div>
+ <div class="trip"><div><b>武汉异地服务费</b><small>异地运输及团队差旅 · 全项目计收一次</small></div><strong>${yuan(values.trip)}</strong></div>
+ <div class="inclusion"><p>以各区植物与辅材合计为基数。人工含搬运、栽植和现场布置，设计服务含搭配设计及本地运输。两项合计 ${combinedRate()}%，已计入分区报价。</p><p>${priceExclusions}品种与数量以复尺和选苗为准。</p></div></div></div>`
 }
 function field(path,value,name,step,max){
  return '<input aria-label="'+name+'" name="'+path+'" type="number" autocomplete="off" min="0" max="'+max+'" step="'+step+'" inputmode="'+(step===1?'numeric':'decimal')+'" required value="'+value+'">'
@@ -783,7 +799,7 @@ function field(path,value,name,step,max){
 function editPrices(){
  dirty=false;
  const blocks=priceZones.map(z=>'<section><h3>露台 '+z+'　'+copy[z].title+'<strong id="sub'+z+'"></strong></h3><div class="editRow rowHead"><span>项目 / 单位</span><span>数量</span><span>单价（元）</span><span>金额（元）</span></div>'+segments[z].map(([name,spec,u,,,s,aux],i)=>'<div class="editRow"><div>'+name+'<small>'+u+' · '+(aux?'辅材':s||'植物')+'</small></div>'+field(z+i+'0',values[z][i][0],z+' '+name+'数量',u==='㎡'?0.01:1,9999)+field(z+i+'1',values[z][i][1],z+' '+name+'单价',0.01,9999999)+'<output id="cost'+z+i+'"></output></div>').join('')+'<small id="calc'+z+'" class="calcLine"></small></section>').join('');
- show('editor',xbutton()+'<h2 id="dialogTitle">调整造景报价</h2><p>保存后，当前浏览器会记住报价。转发方案时，请另存含新报价的 HTML。</p><form id="pricing"><div class="charges"><label>人工费率（%）'+field('labor',values.labor,'人工费率',.01,100)+'</label><label>服务费率（%）'+field('rate',values.rate,'服务费率',.01,100)+'</label><label>异地服务费（元）'+field('trip',values.trip,'异地服务费',.01,9999999)+'</label></div><small class="priceHint">两区使用相同费率，均以植物及辅材小计为基数。原清单的 10% 暂拆为人工 6% 与服务 4%。异地服务费全项目只收一次。</small>'+blocks+contactControl()+'<div class="formFooter"><div><small>含人工、服务及异地费</small><strong aria-live="polite" id="grand"></strong></div><div class="submit"><button type="button" data-act="reset">重置</button><button type="button" data-act="saveas">另存 HTML</button><button type="submit" class="primary">保存报价</button></div></div></form>');
+ show('editor',xbutton()+'<h2 id="dialogTitle">调整造景报价</h2><p>保存后，当前浏览器会记住报价。转发方案时，请另存含新报价的 HTML。</p><form id="pricing"><div class="charges"><label>人工费率（%）'+field('labor',values.labor,'人工费率',.01,100)+'</label><label>服务费率（%）'+field('rate',values.rate,'服务费率',.01,100)+'</label><label>武汉异地服务费（元）'+field('trip',values.trip,'异地服务费',.01,9999999)+'</label></div><small class="priceHint">两区使用相同费率，均以植物及辅材小计为基数。布置人工与设计服务分别计取，武汉异地服务费全项目只收一次。</small>'+blocks+contactControl()+'<div class="formFooter"><div><small>含人工、服务及异地费</small><strong aria-live="polite" id="grand"></strong></div><div class="submit"><button type="button" data-act="reset">重置</button><button type="button" data-act="saveas">另存 HTML</button><button type="submit" class="primary">保存报价</button></div></div></form>');
  bindContact();const form=$('#pricing');form.addEventListener('input',ev=>{if(ev.target.type==='file')return;dirty=true;preview()});form.addEventListener('submit',e=>{e.preventDefault();updatePrices(false)});preview()
 }
 function readPrices(){
@@ -855,11 +871,12 @@ function csv(){
   const area='露台 '+z;
   segments[z].forEach(([n,s,u,,,source,aux],i)=>list.push([area,n,s,u,...values[z][i],r[z].lines[i],priceSource(z,i),aux?'造景辅材':'植物材料']));
   list.push([area,'植物材料小计','含基础盆器','','','',r[z].plants],[area,'造景辅材小计','','','','',r[z].supplies],[area,'材料合计','植物及辅材','','','',r[z].base],
-   [area,'人工费','搬运、栽植和现场布置','材料合计',values.labor+'%',r[z].base,r[z].labor,'材料合计 × 人工费率','人工'],
-   [area,'服务费','设计搭配及本地运输','材料合计',values.rate+'%',r[z].base,r[z].service,'材料合计 × 服务费率','服务'],
+   [area,'布置人工费','搬运、栽植和现场布置','材料合计',values.labor+'%',r[z].base,r[z].labor,'材料合计 × 人工费率','人工'],
+   [area,'设计服务费','设计搭配及本地运输','材料合计',values.rate+'%',r[z].base,r[z].service,'材料合计 × 服务费率','服务'],
    [area,'分区合计','材料、人工及服务','','','',r[z].sub])
  }
- list.push(['项目','异地服务费',(values.trip?'全项目一次计收':'待核定')+' · 异地运输及团队差旅','项',1,values.trip,values.trip],['项目','总计','两区合计及一次异地服务费','','','',r.sum],
+ for(const [name,v] of charges(r))list.push(['两区汇总',name,'已含在分区合计内','','','',v]);
+ list.push(['项目','武汉异地服务费',(values.trip?'全项目一次计收':'待核定')+' · 异地运输及团队差旅','项',1,values.trip,values.trip],['项目','总计','两区合计及一次异地服务费','','','',r.sum],
   ['备注','计价说明','人工和服务以各区植物及辅材合计为基数，两项合计 '+combinedRate()+'%。'],
   ['备注','报价范围',priceExclusions+'品种与数量以现场复尺和选苗为准。']);
  download('半意空间-万植造景报价.csv','\uFEFF'+list.map(row=>Array.from({length:9},(_,i)=>'"'+String(row[i]??'').replaceAll('"','""')+'"').join(',')).join('\r\n'),'text/csv')
